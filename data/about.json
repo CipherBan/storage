@@ -35,6 +35,16 @@
       "status": "Active"
     },
 
+    "owner": {
+      "heading": "Project Founder",
+      "name": "Konstantine Kadaria",
+      "role": "Founder and Administrator",
+      "photo": "https://konstantinekadaria.github.io/my-archive/data/site/social-image.png",
+      "biography": "Information about the project's founder, background and responsibilities can be provided here.",
+      "website": "",
+      "location": "Georgia"
+    },
+    
     "history": {
       "heading": "Project History",
       "text": "The project originated in 2024 with the objective of creating a platform that would make quality content accessible to a limited number of users free of charge. Its original business concept involved advertising-based monetization without selling or trading users' personal data or identities. The platform subsequently underwent several stages of technical development, feature expansion and architectural changes.",
@@ -95,16 +105,6 @@
           "description": "The project established its representation across GitHub, Cloudflare, LinkedIn and other online platforms."
         }
       ]
-    },
-
-    "owner": {
-      "heading": "Project Founder",
-      "name": "Konstantine Kadaria",
-      "role": "Founder and Administrator",
-      "photo": "https://konstantinekadaria.github.io/my-archive/data/site/social-image.png",
-      "biography": "Information about the project's founder, background and responsibilities can be provided here.",
-      "website": "",
-      "location": "Georgia"
     },
 
     "organization": {
