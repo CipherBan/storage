@@ -47,7 +47,7 @@
     
     "history": {
       "heading": "Project History",
-      "text": "The project originated in 2024 with the objective of creating a platform that would make quality content accessible to a limited number of users free of charge. Its original business concept involved advertising-based monetization without selling or trading users' personal data or identities. The platform subsequently underwent several stages of technical development, feature expansion and architectural changes.",
+      "text": "The project began in 2024 with the development of its first website. What started as a WordPress-based implementation gradually evolved into a custom web application. Over the following years, development expanded to cover content sharing, account management, advertising, cryptocurrency-related functionality and a privacy-focused architecture separating user accounts from public channels and profiles. The project continues to evolve through ongoing technical development, infrastructure improvements and the establishment of its public presence.",
       "milestones": [
         {
           "year": "2024-05-15",
