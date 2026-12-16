@@ -1,117 +1,169 @@
 {
   "title": "About",
   "date": "2026-05-18",
-  "description": "Learn about this archive, its history, its purpose and the people behind it.",
-  "tags": ["archive", "history", "about"],
-  "keywords": ["archive", "owner", "founder", "organization", "collection"],
-  "searchText": "About this archive, its background, history, owner and collection.",
+  "description": "Project background, history, objectives, ownership, technical development and documentation.",
+  "tags": [
+    "project",
+    "history",
+    "development",
+    "documentation",
+    "about"
+  ],
+  "keywords": [
+    "project history",
+    "founder",
+    "website development",
+    "source code",
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "branding",
+    "privacy",
+    "platform"
+  ],
+  "searchText": "Project background, origins, development history, founder, technical architecture, original website versions, source code, branding, privacy approach and objectives.",
   "featured": false,
 
   "about": {
     "archive": {
       "name": "My Archive",
-      "subtitle": "A place for preserving knowledge, history and information.",
-      "description": "Welcome to My Archive. This project brings together documents, articles, research, photographs and other materials in one organized digital collection. Its purpose is to preserve useful information and make it accessible for future reference.",
-      "image": "https://konstantinekadaria.github.io/my-archive/data/archive/folder/media/cbarch.png",
-      "established": "2026",
-      "type": "Independent digital archive",
+      "subtitle": "Project history and development documentation.",
+      "description": "A digital record of the website's origins, development and technical evolution. The collection includes original source code, HTML, CSS, JavaScript, interface designs, logos, branding, layouts, infrastructure records and previous versions. It documents the project's structure, revisions and development history.",
+      "image": "https://example.github.io/my-archive/data/archive/folder/media/cbarch.png",
+      "established": "2024",
+      "type": "Independent digital project",
       "status": "Active"
     },
 
     "history": {
-      "heading": "Our History",
-      "text": "Every archive begins with an idea. This project started with a simple goal: to collect, organize and preserve information in a place where it can remain accessible. Over time, the collection has grown into a structured digital archive.",
+      "heading": "Project History",
+      "text": "The project originated in 2024 with the objective of creating a platform that would make quality content accessible to a limited number of users free of charge. Its original business concept involved advertising-based monetization without selling or trading users' personal data or identities. The platform subsequently underwent several stages of technical development, feature expansion and architectural changes.",
       "milestones": [
         {
-          "year": "2026",
-          "title": "The Beginning",
-          "description": "The initial idea and structure of the archive were established."
+          "year": "2024-05-15",
+          "title": "Project Foundation",
+          "description": "The initial concept, objectives and structural planning were established."
         },
         {
-          "year": "2026",
-          "title": "Digital Collection",
-          "description": "The first materials were organized and published in the archive."
+          "year": "2024-07-15",
+          "title": "WordPress Development",
+          "description": "The initial website structure and content management system were developed using WordPress."
         },
         {
-          "year": "2026",
-          "title": "Further Development",
-          "description": "New categories, documentation and archive features were introduced."
+          "year": "2024-10-15",
+          "title": "Infrastructure Transition",
+          "description": "The platform transitioned from WordPress to an Nginx-based environment with a locally hosted Node.js application."
+        },
+        {
+          "year": "2025-02-15",
+          "title": "Public Content Sharing",
+          "description": "Public content-sharing functionality was introduced."
+        },
+        {
+          "year": "2025-05-15",
+          "title": "Account System",
+          "description": "User registration and account management capabilities were integrated."
+        },
+        {
+          "year": "2025-10-15",
+          "title": "Internal Advertising",
+          "description": "An internal advertising system based on user-shared advertisements was introduced."
+        },
+        {
+          "year": "2026-01-15",
+          "title": "Cryptocurrency Integration",
+          "description": "Cryptocurrency-related integration capabilities were introduced."
+        },
+        {
+          "year": "2026-05-15",
+          "title": "Account Privacy Architecture",
+          "description": "Channels and profiles were separated from user accounts to improve account unlinkability."
+        },
+        {
+          "year": "2026-07-15",
+          "title": "Codebase Maturity",
+          "description": "The majority of the codebase reached a mature development stage in preparation for launch."
+        },
+        {
+          "year": "2026-10-15",
+          "title": "Infrastructure and Branding",
+          "description": "Work focused on establishing hosting procedures and formalizing the project name and visual identity."
+        },
+        {
+          "year": "Present",
+          "title": "Public Project Presence",
+          "description": "The project established its representation across GitHub, Cloudflare, LinkedIn and other online platforms."
         }
       ]
     },
 
     "owner": {
-      "heading": "About the Owner",
-      "name": "Example Archive Owner",
+      "heading": "Project Founder",
+      "name": "",
       "role": "Founder and Administrator",
-      "photo": "https://konstantinekadaria.github.io/my-archive/data/site/social-image.png",
-      "biography": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. The archive owner is responsible for the direction, organization and development of this project. This section can contain a personal biography, professional background, interests and other relevant information.",
-      "website": "https://example.com",
-      "location": "Example City, Example Country"
+      "photo": "",
+      "biography": "Information about the project's founder, background and responsibilities can be provided here.",
+      "website": "",
+      "location": ""
     },
 
     "organization": {
-      "heading": "Organization",
-      "name": "Example Independent Project",
-      "type": "Independent initiative",
-      "description": "This archive is currently presented as an independent project. It may be operated by an individual, a group, a company, an institution or a non-profit organization.",
-      "website": "https://example.com",
-      "people": [
-        {
-          "name": "Example Contributor",
-          "role": "Research and Documentation"
-        },
-        {
-          "name": "Example Editor",
-          "role": "Editorial Support"
-        }
-      ]
+      "heading": "Project Organization",
+      "name": "My Archive",
+      "type": "Independent digital initiative",
+      "description": "An independently developed digital project. Its development, technical infrastructure, administration and documentation are managed as part of the project's ongoing activities. No separate corporate or institutional affiliation is specified.",
+      "website": "",
+      "people": []
     },
 
     "collection": {
-      "heading": "About the Collection",
-      "description": "The archive contains a growing collection of digital materials. Each item can be documented, categorized and connected with other related materials.",
+      "heading": "Development Records",
+      "description": "The collection documents the website's technical structure, visual identity, original implementations and subsequent modifications. It includes development materials from different stages of the project's lifecycle.",
       "categories": [
-        "Documents and publications",
-        "Historical materials",
-        "Research and references",
-        "Photographs and media",
-        "Articles and educational resources"
+        "Original HTML documents and website structure",
+        "CSS stylesheets and interface designs",
+        "JavaScript source code and functionality",
+        "Logos, branding and visual identity",
+        "Website layouts and design revisions",
+        "Previous website versions and implementations",
+        "Infrastructure and configuration records",
+        "Technical documentation and development notes"
       ],
-      "approach": "Materials are organized to support discovery, reference and long-term preservation. Descriptions and related information may be added to individual archive entries."
+      "approach": "Materials are organized to maintain historical context, identify development stages and preserve original implementations. Where available, records may include dates, versions, descriptions and related technical references."
     },
 
     "mission": {
-      "heading": "Our Mission",
-      "text": "Our mission is to preserve information, support access to knowledge and create an organized resource that can be useful to researchers, readers and future generations."
+      "heading": "Project Objectives",
+      "text": "To preserve the project's development history, maintain access to original technical materials and document its evolution. The underlying platform concept also emphasizes accessible content, advertising-based monetization and the protection of users' personal data and identities."
     },
 
     "sections": [
       {
-        "heading": "Purpose and Objectives",
-        "text": "The archive aims to collect and organize useful information, preserve digital materials and provide a convenient way to explore different subjects. Its structure can develop as the collection grows."
+        "heading": "Original Concept",
+        "text": "The initial concept was to provide quality content free of charge to a limited user base, supported by advertising revenue rather than the sale or exchange of users' personal information."
       },
       {
-        "heading": "Sources and Documentation",
-        "text": "Information may come from publications, historical documents, research, public resources and other materials. Individual archive entries may include descriptions, dates, references and source information."
+        "heading": "Technical Development",
+        "text": "Development progressed from an initial WordPress implementation to an Nginx and Node.js-based environment. Subsequent work introduced content sharing, account management, advertising functionality, cryptocurrency integration and a separated channel and profile architecture."
+      },
+      {
+        "heading": "Privacy and Architecture",
+        "text": "An important architectural objective was to separate channels and profiles from user accounts, reducing direct associations between these elements and improving account unlinkability."
+      },
+      {
+        "heading": "Documentation and Preservation",
+        "text": "Original source files, design materials, branding elements, configurations and previous implementations are documented to maintain a historical record of the project's technical and visual development."
+      },
+      {
+        "heading": "Public Presence",
+        "text": "The project maintains an online presence through platforms including GitHub, Cloudflare and LinkedIn, alongside other relevant online channels."
       },
       {
         "heading": "Acknowledgements",
-        "text": "We would like to thank everyone who contributes knowledge, materials, research and support to the development of this project."
+        "text": "Recognition is extended to individuals and contributors who have provided technical knowledge, feedback, resources or other assistance throughout the project's development."
       }
     ],
 
-    "relatedLinks": [
-      {
-        "label": "Example Resource",
-        "description": "An example of an external reference or related project.",
-        "url": "https://example.com"
-      },
-      {
-        "label": "Documentation",
-        "description": "Additional information and project documentation.",
-        "url": "https://example.org"
-      }
-    ]
+    "relatedLinks": []
   }
 }
