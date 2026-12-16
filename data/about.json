@@ -50,52 +50,52 @@
       "text": "The project began in 2024 with the development of its first website. What started as a WordPress-based implementation gradually evolved into a custom web application. Over the following years, development expanded to cover content sharing, account management, advertising, cryptocurrency-related functionality and a privacy-focused architecture separating user accounts from public channels and profiles. The project continues to evolve through ongoing technical development, infrastructure improvements and the establishment of its public presence.",
       "milestones": [
         {
-          "year": "2024-05-15",
+          "year": "2024",
           "title": "Project Foundation",
           "description": "The initial concept, objectives and structural planning were established."
         },
         {
-          "year": "2024-07-15",
+          "year": "2024",
           "title": "WordPress Development",
           "description": "The initial website structure and content management system were developed using WordPress."
         },
         {
-          "year": "2024-10-15",
+          "year": "2024",
           "title": "Infrastructure Transition",
           "description": "The platform transitioned from WordPress to an Nginx-based environment with a locally hosted Node.js application."
         },
         {
-          "year": "2025-02-15",
+          "year": "2025",
           "title": "Public Content Sharing",
           "description": "Public content-sharing functionality was introduced."
         },
         {
-          "year": "2025-05-15",
+          "year": "2025",
           "title": "Account System",
           "description": "User registration and account management capabilities were integrated."
         },
         {
-          "year": "2025-10-15",
+          "year": "2025",
           "title": "Internal Advertising",
           "description": "An internal advertising system based on user-shared advertisements was introduced."
         },
         {
-          "year": "2026-01-15",
+          "year": "2026",
           "title": "Cryptocurrency Integration",
           "description": "Cryptocurrency-related integration capabilities were introduced."
         },
         {
-          "year": "2026-05-15",
+          "year": "2026",
           "title": "Account Privacy Architecture",
           "description": "Channels and profiles were separated from user accounts to improve account unlinkability."
         },
         {
-          "year": "2026-07-15",
+          "year": "2026",
           "title": "Codebase Maturity",
           "description": "The majority of the codebase reached a mature development stage in preparation for launch."
         },
         {
-          "year": "2026-10-15",
+          "year": "2026",
           "title": "Infrastructure and Branding",
           "description": "Work focused on establishing hosting procedures and formalizing the project name and visual identity."
         },
