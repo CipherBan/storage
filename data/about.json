@@ -12,7 +12,7 @@
       "name": "My Archive",
       "subtitle": "A place for preserving knowledge, history and information.",
       "description": "Welcome to My Archive. This project brings together documents, articles, research, photographs and other materials in one organized digital collection. Its purpose is to preserve useful information and make it accessible for future reference.",
-      "image": "https://k-1st.github.io/my-archive/data/archive/folder/media/cbarch.png",
+      "image": "https://konstantinekadaria.github.io/my-archive/data/archive/folder/media/cbarch.png",
       "established": "2026",
       "type": "Independent digital archive",
       "status": "Active"
@@ -44,7 +44,7 @@
       "heading": "About the Owner",
       "name": "Example Archive Owner",
       "role": "Founder and Administrator",
-      "photo": "https://k-1st.github.io/my-archive/data/site/social-image.png",
+      "photo": "https://konstantinekadaria.github.io/my-archive/data/site/social-image.png",
       "biography": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. The archive owner is responsible for the direction, organization and development of this project. This section can contain a personal biography, professional background, interests and other relevant information.",
       "website": "https://example.com",
       "location": "Example City, Example Country"
