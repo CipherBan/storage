@@ -156,17 +156,6 @@
         "text": "Recognition is extended to individuals and contributors who have provided technical knowledge, feedback, resources or other assistance throughout the project's development."
       }
     ],
-    "relatedLinks": [
-      {
-        "label": "Example Resource",
-        "description": "An example of an external reference or related project.",
-        "url": "https://example.com"
-      },
-      {
-        "label": "Documentation",
-        "description": "Additional information and project documentation.",
-        "url": "https://example.org"
-      }
-    ]
+    "relatedLinks": []
   }
 }
