@@ -27,7 +27,7 @@
     "archive": {
       "name": "CipherBan",
       "subtitle": "Historical documentation and development records of CipherBan.",
-      "description": "This archive preserves selected records of CipherBan's visual identity, website development and technical evolution. The collection includes design previews, source samples, earlier website files and related documentation. It is a curated historical record, not a complete copy of every project version or system.",
+      "description": "The archive brings together visual identity work, website development materials, technical samples and project documentation from CipherBan's development.",
       "image": "https://konstantinekadaria.github.io/my-archive/data/archive/folder/media/cbarch.png",
       "established": "2024",
       "type": "Project archive",
@@ -57,7 +57,7 @@
     },
     "history": {
       "heading": "Project History",
-      "text": "The materials currently catalogued here document selected stages of the project's early visual and technical development: a design sketch, a logo preview, a WordPress PHP template, a domain-related placeholder document and an Nginx-era HTML sample. These records do not form a complete chronology. Dates shown alongside them are filename or reference dates unless independently verified.",
+      "text": "The collection brings together early visual and technical materials from CipherBan's development, including design sketches, logo artwork, a WordPress template, a domain-related document and an HTML sample from the Nginx-era website.",
       "milestones": [
         {
           "year": "2024",
@@ -120,13 +120,13 @@
       "heading": "Project Identity",
       "name": "CipherBan",
       "type": "Independent digital project",
-      "description": "An independently developed digital project. Its development, technical infrastructure, administration and documentation are managed as part of the project's ongoing activities. No separate corporate or institutional affiliation is specified.",
+      "description": "CipherBan is an independently developed digital project.",
       "website": "",
       "people": []
     },
     "collection": {
       "heading": "Development Records",
-      "description": "The collection documents the website's technical structure, visual identity, original implementations and subsequent modifications. It includes development materials from different stages of the project's lifecycle.",
+      "description": "The collection documents the project's visual identity, website structure, original implementations and technical development.",
       "categories": [
         "Original HTML documents and website structure",
         "CSS stylesheets and interface designs",
@@ -137,16 +137,16 @@
         "Infrastructure and configuration records",
         "Technical documentation and development notes"
       ],
-      "approach": "Materials are organized to maintain historical context, identify development stages and preserve original implementations. Where available, records may include dates, versions, descriptions and related technical references."
+      "approach": "Materials are organized by subject and development stage, with descriptions and references that make the collection easier to explore."
     },
     "mission": {
       "heading": "Purpose of This Archive",
-      "text": "This archive preserves selected historical materials, keeps original technical records accessible and explains what each item can—and cannot—establish about the project's development."
+      "text": "The archive brings together visual, technical and documentary records from CipherBan's development in an organized collection for exploration and reference."
     },
     "sections": [
       {
-        "heading": "CipherBan's Stated Concept",
-        "text": "The project's original concept described providing quality content free of charge to a limited user base, supported by advertising revenue rather than the sale or exchange of users' personal information. This describes the stated concept, not a claim that every planned feature has been implemented."
+        "heading": "Project Concept",
+        "text": "CipherBan was conceived as a platform where creators could publish and share content while controlling access to their work. The original concept included free access for a limited user base, supported by advertising rather than the sale or exchange of users' personal information."
       }
     ],
     "relatedLinks": [
