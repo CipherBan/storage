@@ -43,7 +43,7 @@
       "id": "history-logo-svg",
       "year": 2024,
       "title": "Logo Development",
-      "description": "The project's logo in its original SVG format, documenting the visual identity developed after the earliest sketches.",
+      "description": "A preserved PNG preview of the project's logo, documenting a stage of the visual identity. The original editable SVG file has not been supplied.",
       "html": "archive/folder/item-3.html",
       "assets": [
         {
@@ -79,7 +79,7 @@
       "id": "history-first-wordpress",
       "year": 2024,
       "title": "WordPress Development Sample",
-      "description": "A preserved PHP page template for a WordPress Author Page. This sample documents part of the WordPress development work, but does not by itself establish the first WordPress website or the earliest theme. An earlier theme archive may provide stronger evidence if found.",
+      "description": "A preserved PHP template for a WordPress Author Page. This sample documents part of the WordPress development work and provides an example of the site's template structure.",
       "html": "archive/folder/item-4.html",
       "assets": [
         {
@@ -110,15 +110,15 @@
           ]
         }
       ],
-      "dateStatus": "Filename date recorded; earlier WordPress theme or site files may exist.",
+      "dateStatus": "Filename date recorded for this PHP sample; it does not establish the start date of the WordPress website.",
       "dateLabel": "2024-07-10",
-      "dateNote": "Date supplied in the filename. It may be a last-modified or reference date for this PHP sample, not the start date of the WordPress website."
+      "dateNote": "Date supplied in the filename and used here as the reference date for this PHP sample. It is not presented as the start date of the WordPress website."
     },
     {
       "id": "history-domain-registration",
       "year": 2024,
       "title": "Domain Registration",
-      "description": "Screenshots and records related to the original domain purchase and registration. These materials can help establish when the project first secured its web address.",
+      "description": "A placeholder file is currently preserved for this entry. It is not verified as a purchase receipt or registration confirmation, so the domain registration date remains unconfirmed.",
       "html": "archive/folder/item-5.html",
       "assets": [
         {
