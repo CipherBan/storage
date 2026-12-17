@@ -81,6 +81,20 @@
           "format": ".html"
         }
       ]
+    },
+    {
+      "id": "history-cipherban-public-showcase",
+      "year": 2026,
+      "title": "CipherBan Website — Public Showcase",
+      "description": "A Wayback Machine capture record for the publicly accessible CipherBan website on 17 December 2026. The Save Page Now process reported downloading 95 page elements, preserving a dated reference to the site's public-facing presentation.",
+      "html": "archive/folder/item-7.html",
+      "tags": [
+        "history",
+        "CipherBan",
+        "website",
+        "public showcase",
+        "Internet Archive"
+      ]
     }
   ]
 }
