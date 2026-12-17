@@ -61,58 +61,28 @@
       "milestones": [
         {
           "year": "2024",
-          "title": "Project Foundation",
-          "description": "The initial concept, objectives and structural planning were established."
+          "title": "Early Design Sketches",
+          "description": "Visual experiments exploring the project's early creative direction."
+        },
+        {
+          "year": "2024",
+          "title": "Logo Development",
+          "description": "Logo artwork documenting the development of CipherBan's visual identity."
         },
         {
           "year": "2024",
           "title": "WordPress Development",
-          "description": "The initial website structure and content management system were developed using WordPress."
+          "description": "A preserved PHP template documents part of the project's WordPress development."
         },
         {
           "year": "2024",
-          "title": "Infrastructure Transition",
-          "description": "The platform transitioned from WordPress to an Nginx-based environment with a locally hosted Node.js application."
+          "title": "Domain-related Records",
+          "description": "A domain-related document forms part of the project's early records."
         },
         {
-          "year": "2025",
-          "title": "Public Content Sharing",
-          "description": "Public content-sharing functionality was introduced."
-        },
-        {
-          "year": "2025",
-          "title": "Account System",
-          "description": "User registration and account management capabilities were integrated."
-        },
-        {
-          "year": "2025",
-          "title": "Internal Advertising",
-          "description": "An internal advertising system based on user-shared advertisements was introduced."
-        },
-        {
-          "year": "2026",
-          "title": "Cryptocurrency Integration",
-          "description": "Cryptocurrency-related integration capabilities were introduced."
-        },
-        {
-          "year": "2026",
-          "title": "Account Privacy Architecture",
-          "description": "Channels and profiles were separated from user accounts to improve account unlinkability."
-        },
-        {
-          "year": "2026",
-          "title": "Codebase Maturity",
-          "description": "The majority of the codebase reached a mature development stage in preparation for launch."
-        },
-        {
-          "year": "2026",
-          "title": "Infrastructure and Branding",
-          "description": "Work focused on establishing hosting procedures and formalizing the project name and visual identity."
-        },
-        {
-          "year": "Present",
-          "title": "Public Project Presence",
-          "description": "The project established its representation across GitHub, Cloudflare, LinkedIn and other online platforms."
+          "year": "2024",
+          "title": "Nginx-era Website",
+          "description": "A preserved HTML page documents an early implementation of the project website."
         }
       ]
     },
@@ -163,7 +133,7 @@
       {
         "label": "CipherBan on GitHub",
         "url": "https://github.com/CipherBan",
-        "description": "Preserved GitHub organization presence. No public repositories have been published there yet."
+        "description": "CipherBan's GitHub organization."
       },
       {
         "label": "CipherBan on LinkedIn",
