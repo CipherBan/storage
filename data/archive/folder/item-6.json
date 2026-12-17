@@ -1,7 +1,7 @@
 {
-  "title": "Preserved Nginx-era HTML Sample",
+  "title": "Nginx-era Website Sample",
   "date": "",
-  "description": "A preserved index.html file associated with the project's Nginx-era website. It documents a website implementation sample, but does not by itself establish the first deployment or the complete server configuration.",
+  "description": "An HTML page from the project's Nginx-era website, preserved as an example of its early web implementation.",
   "tags": [
     "history",
     "Nginx",
@@ -13,6 +13,6 @@
     "website sample",
     "infrastructure"
   ],
-  "searchText": "Preserved Nginx-era index.html sample; not a complete website or server configuration.",
+  "searchText": "Nginx-era website HTML sample and early web implementation.",
   "featured": true
 }
