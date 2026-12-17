@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en" style="display: none;"> 
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Site Title</title>
+
+  <!-- Favicon Link -->
+<link rel="icon" href="/images/50x50/100-108.ico" type="image/x-icon">
+</head>
+<body>
+  <div class="page-wrapper">
+    <!-- Header is loaded dynamically here -->
+    <div id="header"></div>
+
+    <div class="block-group">
+      <!-- Left Column: Advertisement -->
+      <aside class="left-column">
+        <p>Advertisement</p>
+      </aside>
+
+      <!-- Main Content Section -->
+      <main class="middle-container">
+        <div class="middle-column">
+          <!-- Content Top with Buttons -->
+          <div class="content-top">
+            <div class="top-buttons">
+              <a href="#" class="top-button" onclick="showContent('file')">File</a>
+              <a href="#" class="top-button" onclick="showContent('template')">Template</a>
+              <a href="#" class="top-button" onclick="showContent('message')">Message</a>
+              <a href="#" class="top-button" onclick="showContent('contact')">Contact</a>
+              <a href="#" class="top-button" onclick="showContent('stream')">Stream</a>
+            </div>
+            <div class="info-button-container">
+              <a href="#" class="top-button info-button active" onclick="showContent('info')">i</a>
+            </div>
+          </div>
+
+          <!-- Separator -->
+          <div class="separator"></div>
+
+          <!-- Middle Section with Switchable Content -->
+          <div class="content-middle">
+            <div id="info" class="content-section">
+              • File - Manage files<br><br>
+              • Template - Access templates<br><br>
+              • Message - Messaging feature<br><br>
+              • Contact - Manage contacts<br><br>
+              • Stream - Real-time content viewing
+            </div>
+            <div id="file" class="content-section" style="display:none;">File Content</div>
+            <div id="template" class="content-section" style="display:none;">Template Content</div>
+            <div id="message" class="content-section" style="display:none;">Message Content</div>
+            <div id="contact" class="content-section" style="display:none;">Contact Content</div>
+            <div id="stream" class="content-section" style="display:none;">Stream Content</div>
+          </div>
+
+          <!-- Separator -->
+          <div class="separator"></div>
+
+          <!-- Bottom Section -->
+          <div class="content-bottom">
+            <p>Bottom</p>
+            <button class="fullscreen-button" aria-label="Toggle full screen"> ⛶ </button>
+          </div>
+        </div>
+
+        <div class="additional-content">
+          <div class="middle-ads">
+            <p>Middle Ads Content</p>
+          </div>
+          <div class="plain-container">
+            <p>Plain Content</p>
+          </div>
+        </div>
+      </main>
+
+      <!-- Right Column: Sidebar with Chat and Advertisement -->
+      <aside class="right-column">
+        <div class="chat-section">
+          <p>Chat Content</p>
+        </div>
+        <div class="advertisement-section">
+          <p>Advertisement</p>
+        </div>
+      </aside>
+    </div>
+
+    <!-- Footer is loaded dynamically here -->
+    <div id="footer"></div>
+  </div>
+
+<!-- Mobile Chat Section -->
+<div id="m-chat-section" class="m-chat-section" style="display: none;"></div> <!-- Initially hidden -->
+
+<!-- Chat Button for Small Devices -->
+<button class="chat-button" aria-label="Toggle chat" onclick="toggleChat()">💬</button>
+
+  <script>window.addEventListener('load', () => document.documentElement.style.display = 'block');</script>
+  <script src="/js/m-chat.js"></script>
+  <script src="/js/load.js"></script>
+  <script src="js/script.js" defer></script>
+  <script src="js/index.js" defer></script>
+
+</body>
+</html>
