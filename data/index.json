@@ -1,7 +1,7 @@
 {
   "title": "Home",
   "date": "2026-11-22",
-  "description": "Welcome to My Archive. Explore our collection, discover featured materials and learn about this project.",
+  "description": "Explore the history, design and development records of CipherBan.",
   "tags": [
     "home",
     "archive",
@@ -13,14 +13,14 @@
     "recent",
     "archive"
   ],
-  "searchText": "Homepage introduction and featured archive collection.",
+  "searchText": "CipherBan Project Archive homepage introduction and featured historical development records.",
   "featured": false,
   "home": {
     "welcome": {
       "enabled": true,
-      "heading": "Welcome to My Archive",
-      "subtitle": "A place for preserving knowledge, history and information.",
-      "description": "Explore a growing collection of documents, articles, research, photographs and other materials. Discover information, browse the archive and learn more about the project.",
+      "heading": "Welcome to the CipherBan Project Archive",
+      "subtitle": "Preserving the history, design and development of CipherBan.",
+      "description": "This archive documents the evolution of CipherBan through original designs, source files, technical records, interface experiments and historical materials. It preserves selected evidence and earlier implementations as a reference for the project's development.",
       "image": "data/archive/folder/media/cbarch.png",
       "primaryButton": {
         "label": "Explore the Archive",
