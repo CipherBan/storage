@@ -1,6 +1,6 @@
 {
   "title": "Nginx-era Website",
-  "description": "An HTML page from the Nginx-era website, showing an early implementation of the project's web interface.",
+  "description": "An HTML page from an early website implementation. Its interface includes File, Template, Message, Contact and Stream sections, providing a snapshot of the website's structure and planned features.",
   "tags": [
     "history",
     "Nginx",
