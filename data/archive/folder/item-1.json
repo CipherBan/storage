@@ -1,10 +1,22 @@
 {
-    "title": "Example Archive Item 1",
-    "date": "2026-05-18",
-    "description": "A short description of this archived item.",
-    "tags": ["technology", "research"],
-    "keywords": ["web", "development"],
-    "searchText": "Additional text used for searching.",
+    "title": "CIPHERBAN — Trademark Registration Process",
+    "date": "2026-12-14",
+    "description": "CIPHERBAN is undergoing trademark registration proceedings with Sakpatenti, the National Intellectual Property Center of Georgia. A corresponding record is available in the WIPO Global Brand Database. The registration process is ongoing; this archive entry does not claim that a trademark registration certificate has been issued.",
+    "tags": [
+        "CIPHERBAN",
+        "trademark",
+        "intellectual property",
+        "Sakpatenti",
+        "WIPO"
+    ],
+    "keywords": [
+        "trademark application",
+        "Georgia",
+        "brand protection",
+        "registration process",
+        "WIPO Global Brand Database"
+    ],
+    "searchText": "CIPHERBAN trademark registration process Sakpatenti Georgia WIPO Global Brand Database record GE502026000142273 status date December 14 2026 ongoing application not registered certificate",
     "featured": false,
     "thumbnail": "data/archive/folder/media/cbarch.png"
 }
