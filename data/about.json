@@ -27,7 +27,7 @@
     "archive": {
       "name": "CipherBan",
       "subtitle": "Historical documentation and development records of CipherBan.",
-      "description": "A digital record of the website's origins, development and technical evolution. The collection includes original source code, HTML, CSS, JavaScript, interface designs, logos, branding, layouts, infrastructure records and previous versions. It documents the project's structure, revisions and development history.",
+      "description": "This archive preserves selected records of CipherBan's visual identity, website development and technical evolution. The collection includes design previews, source samples, earlier website files and related documentation. It is a curated historical record, not a complete copy of every project version or system.",
       "image": "https://konstantinekadaria.github.io/my-archive/data/archive/folder/media/cbarch.png",
       "established": "2024",
       "type": "Project archive",
@@ -38,13 +38,26 @@
       "name": "Konstantine Kadaria",
       "role": "Founder and Administrator",
       "photo": "https://konstantinekadaria.github.io/my-archive/data/site/social-image.png",
-      "biography": "Konstantine Kadaria is an artist from Georgia with a long-standing interest in creative and digital technologies. After graduating from the Tbilisi State Academy of Arts in 2013, he moved from traditional oil painting towards digital painting, digital art, and web design. His interest in building websites eventually introduced him to coding and automation. In 2022, he began experimenting with programming through personal projects, and in 2024 he moved towards direct development with HTML, CSS, JavaScript, and AI tools. His experiments with encryption inspired Cipherban, a platform designed for creators to publish and share content privately while controlling access to their work. Its long-term ambition is a self-sustaining ecosystem built around automated processes, reducing the need for human involvement in personal data handling.",
       "website": "",
-      "location": "Zugdidi, Georgia"
+      "location": "Zugdidi, Georgia",
+      "biographySections": [
+        {
+          "heading": "Art and education",
+          "text": "Konstantine Kadaria is an artist from Georgia. He graduated from the Tbilisi State Academy of Arts in 2013."
+        },
+        {
+          "heading": "Move into digital work",
+          "text": "He later moved from traditional oil painting toward digital painting, digital art and web design. His interest in building websites led him to coding and automation. In 2022, he began experimenting with programming through personal projects; in 2024, he worked more directly with HTML, CSS, JavaScript and AI tools."
+        },
+        {
+          "heading": "The CipherBan concept",
+          "text": "Experiments with encryption inspired CipherBan, conceived as a platform for creators to publish and share content privately while controlling access to their work. Its longer-term ambition is a self-sustaining ecosystem with automated processes and reduced human involvement in personal-data handling."
+        }
+      ]
     },
     "history": {
       "heading": "Project History",
-      "text": "The project began in 2024 with the development of its first website. What started as a WordPress-based implementation gradually evolved into a custom web application. Over the following years, development expanded to cover content sharing, account management, advertising, cryptocurrency-related functionality and a privacy-focused architecture separating user accounts from public channels and profiles. The project continues to evolve through ongoing technical development, infrastructure improvements and the establishment of its public presence.",
+      "text": "The materials currently catalogued here document selected stages of the project's early visual and technical development: a design sketch, a logo preview, a WordPress PHP template, a domain-related placeholder document and an Nginx-era HTML sample. These records do not form a complete chronology. Dates shown alongside them are filename or reference dates unless independently verified.",
       "milestones": [
         {
           "year": "2024",
@@ -127,33 +140,13 @@
       "approach": "Materials are organized to maintain historical context, identify development stages and preserve original implementations. Where available, records may include dates, versions, descriptions and related technical references."
     },
     "mission": {
-      "heading": "Project Objectives",
-      "text": "To preserve the project's development history, maintain access to original technical materials and document its evolution. The underlying platform concept also emphasizes accessible content, advertising-based monetization and the protection of users' personal data and identities."
+      "heading": "Purpose of This Archive",
+      "text": "This archive preserves selected historical materials, keeps original technical records accessible and explains what each item can—and cannot—establish about the project's development."
     },
     "sections": [
       {
-        "heading": "Original Concept",
-        "text": "The initial concept was to provide quality content free of charge to a limited user base, supported by advertising revenue rather than the sale or exchange of users' personal information."
-      },
-      {
-        "heading": "Technical Development",
-        "text": "Development progressed from an initial WordPress implementation to an Nginx and Node.js-based environment. Subsequent work introduced content sharing, account management, advertising functionality, cryptocurrency integration and a separated channel and profile architecture."
-      },
-      {
-        "heading": "Privacy and Architecture",
-        "text": "An important architectural objective was to separate channels and profiles from user accounts, reducing direct associations between these elements and improving account unlinkability."
-      },
-      {
-        "heading": "Documentation and Preservation",
-        "text": "Original source files, design materials, branding elements, configurations and previous implementations are documented to maintain a historical record of the project's technical and visual development."
-      },
-      {
-        "heading": "Public Presence",
-        "text": "The project maintains an online presence through platforms including GitHub, Cloudflare and LinkedIn, alongside other relevant online channels."
-      },
-      {
-        "heading": "Acknowledgements",
-        "text": "Recognition is extended to individuals and contributors who have provided technical knowledge, feedback, resources or other assistance throughout the project's development."
+        "heading": "CipherBan's Stated Concept",
+        "text": "The project's original concept described providing quality content free of charge to a limited user base, supported by advertising revenue rather than the sale or exchange of users' personal information. This describes the stated concept, not a claim that every planned feature has been implemented."
       }
     ],
     "relatedLinks": [
