@@ -1,57 +1,33 @@
+<!-- Project-history detail page: the preserved HTML is previewed only inside a sandboxed iframe. -->
 <article class="archive-item history-evidence-item" data-archive-item="history-first-nginx">
-    <header class="archive-item-header">
-        <p class="archive-item-kicker">Project History · Original Material</p>
-        <h1>First Nginx Website Version</h1>
-        <p>The first preserved website version after the transition to an Nginx-based environment. The original index.html is a key reference for this stage of the project's technical development.</p>
-    </header>
-
-    <section class="archive-item-content">
-        <h2>Historical Context</h2>
-        <p>The original index.html and, if available, a ZIP of the surrounding website files will be added here. Any later preview or cleaned-up copy will remain separate from the preserved original.</p>
-    </section>
-
-    <section class="archive-item-content" data-archive-assets="history-first-nginx">
-        <h2>Archived Materials</h2>
-        <p class="archive-materials-placeholder">Original files have not yet been attached. This section is reserved for the preserved source materials, previews and download links.</p>
-        <ul>
-            <li>Original index.html</li>
-            <li>complete website snapshot</li>
-            <li>preview.</li>
-        </ul>
-    </section>
-
-    <section class="archive-item-content">
-        <h2>Preservation Notes</h2>
-        <p>Original files will be kept unchanged. Where useful, separate preview copies and ZIP packages may be provided. Dates will be recorded only when supported by the original material or other reliable records.</p>
-    </section>
+  <header class="archive-item-header">
+    <p class="archive-item-kicker">Project history · Infrastructure</p>
+    <h1>Preserved Nginx-era HTML Sample</h1>
+    <p>A preserved index.html file associated with the project's Nginx-era website. It documents a website implementation sample, but does not by itself establish the first deployment or the complete server configuration.</p>
+    <p class="history-date"><strong>Filename date:</strong> <time datetime="2024-12-15">15 December 2024</time></p>
+    <p class="history-date-note">The date is recorded from the supplied filename. It may be a last-modified or reference date; the first deployment may have been earlier.</p>
+  </header>
+  <section class="archive-item-content">
+    <h2>Isolated page preview</h2>
+    <p class="history-caption">The archived HTML is displayed in a sandboxed frame. Its scripts are not allowed to run inside the archive page.</p>
+    <iframe class="history-html-preview" title="Sandboxed preview of the preserved Nginx-era index.html" src="data/archive/folder/media/12-15-2024-nginx-index.html" sandbox="" loading="lazy" referrerpolicy="no-referrer"></iframe>
+    <p><a href="data/archive/folder/media/12-15-2024-nginx-index.html" download>Download the preserved HTML file</a></p>
+  </section>
+  <section class="archive-item-content">
+    <h2>Historical context</h2>
+    <p>This is one selected HTML file from the period. It is not a complete website, an Nginx configuration package, or a Node.js application backup.</p>
+  </section>
+  <section class="archive-item-content">
+    <h2>Preservation notes</h2>
+    <p>The original HTML is linked as a separate file and previewed in an isolated frame. Additional selected files can be documented individually if they add useful evidence to this stage.</p>
+  </section>
 </article>
-
 <style>
-.history-evidence-item {
-    max-width: 900px;
-    margin: 0 auto;
-    line-height: 1.75;
-}
-.history-evidence-item .archive-item-kicker {
-    margin: 0 0 8px;
-    color: var(--muted-color);
-    font-size: 13px;
-    letter-spacing: .04em;
-    text-transform: uppercase;
-}
-.history-evidence-item .archive-item-header {
-    margin-bottom: 30px;
-}
-.history-evidence-item .archive-item-content {
-    margin: 28px 0;
-}
-.history-evidence-item .archive-item-content h2 {
-    margin-bottom: 10px;
-}
-.history-evidence-item .archive-materials-placeholder {
-    padding: 14px 16px;
-    border: 1px dashed var(--soft-border);
-    border-radius: 8px;
-    color: var(--muted-color);
-}
+.history-evidence-item{max-width:900px;margin:0 auto;line-height:1.75}
+.history-evidence-item .archive-item-kicker,.history-evidence-item .history-date-note,.history-evidence-item .history-caption{color:var(--muted-color)}
+.history-evidence-item .archive-item-kicker{font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+.history-evidence-item .history-date{margin-bottom:4px}
+.history-evidence-item .history-date-note{font-size:13px;margin-top:0}
+.history-evidence-item .archive-item-content{margin:28px 0}
+.history-evidence-item .history-html-preview{display:block;width:100%;height:480px;border:1px solid var(--soft-border);border-radius:10px;background:#fff}
 </style>
