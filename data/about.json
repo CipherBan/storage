@@ -40,7 +40,7 @@
       "photo": "https://konstantinekadaria.github.io/my-archive/data/site/social-image.png",
       "biography": "Konstantine Kadaria is an artist from Georgia with a long-standing interest in creative and digital technologies. After graduating from the Tbilisi State Academy of Arts in 2013, he moved from traditional oil painting towards digital painting, digital art, and web design. His interest in building websites eventually introduced him to coding and automation. In 2022, he began experimenting with programming through personal projects, and in 2024 he moved towards direct development with HTML, CSS, JavaScript, and AI tools. His experiments with encryption inspired Cipherban, a platform designed for creators to publish and share content privately while controlling access to their work. Its long-term ambition is a self-sustaining ecosystem built around automated processes, reducing the need for human involvement in personal data handling.",
       "website": "",
-      "location": "Georgia"
+      "location": "Zugdidi, Georgia"
     },
     "history": {
       "heading": "Project History",
@@ -156,6 +156,32 @@
         "text": "Recognition is extended to individuals and contributors who have provided technical knowledge, feedback, resources or other assistance throughout the project's development."
       }
     ],
-    "relatedLinks": []
+    "relatedLinks": [
+      {
+        "label": "Personal GitHub",
+        "url": "https://github.com/konstantinekadaria",
+        "description": "Personal GitHub profile and development work."
+      },
+      {
+        "label": "LinkedIn — Konstantine Kadaria",
+        "url": "https://ge.linkedin.com/in/konstantine-kadaria-0511b2453",
+        "description": "Professional profile and background."
+      },
+      {
+        "label": "CipherBan on GitHub",
+        "url": "https://github.com/CipherBan",
+        "description": "Preserved GitHub organization presence. No public repositories have been published there yet."
+      },
+      {
+        "label": "CipherBan on LinkedIn",
+        "url": "https://www.linkedin.com/company/cipherban?trk=public_profile_topcard-current-company",
+        "description": "CipherBan project page and updates."
+      },
+      {
+        "label": "CipherBan Website",
+        "url": "https://cipherban.pages.dev/",
+        "description": "Live static website showcasing the project's public-facing pages."
+      }
+    ]
   }
 }
