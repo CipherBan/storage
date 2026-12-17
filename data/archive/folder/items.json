@@ -156,8 +156,8 @@
     {
       "id": "history-first-nginx",
       "year": 2024,
-      "title": "First Nginx Website Version",
-      "description": "The earliest preserved website version after the transition to an Nginx-based environment. The original index.html and, if available, the surrounding site files can be included.",
+      "title": "Preserved Nginx-era HTML Sample",
+      "description": "A preserved index.html file associated with the project's Nginx-era website. It documents one implementation sample; it does not establish the first deployment or represent a complete website or server configuration.",
       "html": "archive/folder/item-6.html",
       "assets": [
         {
