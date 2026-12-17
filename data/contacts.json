@@ -1,116 +1,66 @@
 {
-  "title": "Contacts",
+  "title": "Contact",
   "date": "2026-05-18",
-  "description": "Public contact information and ways to reach the archive owner.",
-  "tags": ["contact", "communication"],
-  "keywords": ["email", "phone", "address", "social media"],
-  "searchText": "Contact information for the archive owner.",
+  "description": "Public profiles and project links for Konstantine Kadaria and CipherBan.",
+  "tags": [
+    "contact",
+    "profiles",
+    "CipherBan",
+    "GitHub",
+    "LinkedIn"
+  ],
+  "keywords": [
+    "Konstantine Kadaria",
+    "Zugdidi Georgia",
+    "GitHub",
+    "LinkedIn",
+    "CipherBan",
+    "project website"
+  ],
+  "searchText": "Public contact page for Konstantine Kadaria. Location: Zugdidi, Georgia. Personal GitHub and LinkedIn profiles. CipherBan GitHub organization, LinkedIn company page and live static website. No public phone number or email address.",
   "featured": false,
-
   "contact": {
     "enabled": true,
-    "heading": "Get in Touch",
-    "intro": "These are sample contact details for testing the Contacts page.",
-
+    "heading": "Connect & Explore",
+    "intro": "Find the public profiles and project pages below. To protect privacy, no personal phone number or email address is published on this page.",
     "owner": {
-      "name": "Example Archive Owner",
-      "role": "Archive Owner",
-      "organization": "Example Organization",
-      "photo": "data/site/social-image.png"
+      "name": "Konstantine Kadaria",
+      "role": "Founder · Artist · Independent Digital Creator",
+      "organization": "Personal profile",
+      "photo": "data/site/social-image.png",
+      "location": "Zugdidi, Georgia"
     },
-
-    "methods": [
-      {
-        "type": "email",
-        "label": "General inquiries",
-        "value": "hello@example.com",
-        "url": ""
-      },
-      {
-        "type": "phone",
-        "label": "Telephone",
-        "value": "+1 202-555-0147",
-        "url": ""
-      },
-      {
-        "type": "whatsapp",
-        "label": "WhatsApp (test)",
-        "value": "+1 202-555-0147",
-        "url": "https://example.com/whatsapp-placeholder"
-      },
-      {
-        "type": "telegram",
-        "label": "Telegram (test)",
-        "value": "Example account",
-        "url": "https://example.com/telegram-placeholder"
-      }
-    ],
-
-    "addresses": [
-      {
-        "label": "Example office",
-        "street": "123 Example Street",
-        "city": "Example City",
-        "region": "Example Region",
-        "postalCode": "00000",
-        "country": "Example Country",
-        "mapUrl": "https://example.com/map-placeholder"
-      }
-    ],
-
-    "websites": [
-      {
-        "label": "Official website",
-        "url": "https://example.com",
-        "description": "Example website link"
-      }
-    ],
-
     "socialLinks": [
       {
-        "label": "Facebook",
-        "platform": "Facebook",
-        "url": "https://example.com/facebook-placeholder"
+        "label": "GitHub",
+        "platform": "Personal development profile",
+        "url": "https://github.com/konstantinekadaria",
+        "description": "Code, repositories and development activity."
       },
       {
-        "label": "Instagram",
-        "platform": "Instagram",
-        "url": "https://example.com/instagram-placeholder"
-      },
-      {
-        "label": "YouTube",
-        "platform": "YouTube",
-        "url": "https://example.com/youtube-placeholder"
+        "label": "LinkedIn",
+        "platform": "Professional profile",
+        "url": "https://ge.linkedin.com/in/konstantine-kadaria-0511b2453",
+        "description": "Professional background and public profile."
       }
     ],
-
-    "hours": {
-      "timezone": "UTC",
-      "items": [
-        {
-          "days": "Monday–Friday",
-          "hours": "09:00–17:00"
-        },
-        {
-          "days": "Saturday",
-          "hours": "10:00–14:00"
-        },
-        {
-          "days": "Sunday",
-          "hours": "Closed"
-        }
-      ],
-      "note": "These are example opening hours for display testing."
-    },
-
     "additionalLinks": [
       {
-        "label": "Help and information",
-        "url": "https://example.com/help",
-        "description": "Example additional resource"
+        "label": "CipherBan Website",
+        "url": "https://cipherban.pages.dev/",
+        "description": "Explore the live static website and its public-facing pages."
+      },
+      {
+        "label": "CipherBan on LinkedIn",
+        "url": "https://www.linkedin.com/company/cipherban",
+        "description": "The project's company page and public updates."
+      },
+      {
+        "label": "CipherBan on GitHub",
+        "url": "https://github.com/CipherBan",
+        "description": "The preserved GitHub organization. No public repositories have been published there yet."
       }
     ],
-
-    "publicNote": "This is sample information used to test the Contacts page layout. It is not a real archive owner's contact information."
+    "publicNote": "CipherBan's GitHub organization is reserved and preserved as part of the project's public identity. Its repositories have not yet been published."
   }
 }
