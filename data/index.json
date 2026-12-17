@@ -1,6 +1,5 @@
 {
   "title": "Home",
-  "date": "2026-11-22",
   "description": "Explore the history, design and development records of CipherBan.",
   "tags": [
     "home",
@@ -46,14 +45,14 @@
     "about": {
       "enabled": true,
       "heading": "About This Archive",
-      "description": "Learn about the archive, its purpose, history and the people behind it.",
+      "description": "Explore the history, purpose and development of CipherBan.",
       "buttonLabel": "Learn More"
     },
     "contact": {
       "enabled": true,
-      "heading": "Get in Touch",
-      "description": "Have a question or want to get in touch? Find the available contact information here.",
-      "buttonLabel": "Contact Us"
+      "heading": "Profiles & Project Links",
+      "description": "Explore public profiles and CipherBan project pages.",
+      "buttonLabel": "View Profiles & Links"
     }
   }
 }
