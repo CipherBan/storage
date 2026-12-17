@@ -2,11 +2,19 @@
   "title": "Home",
   "date": "2026-11-22",
   "description": "Welcome to My Archive. Explore our collection, discover featured materials and learn about this project.",
-  "tags": ["home", "archive", "welcome"],
-  "keywords": ["welcome", "featured", "recent", "archive"],
+  "tags": [
+    "home",
+    "archive",
+    "welcome"
+  ],
+  "keywords": [
+    "welcome",
+    "featured",
+    "recent",
+    "archive"
+  ],
   "searchText": "Homepage introduction and featured archive collection.",
   "featured": false,
-
   "home": {
     "welcome": {
       "enabled": true,
@@ -23,28 +31,24 @@
         "action": "search"
       }
     },
-
     "featured": {
       "enabled": true,
       "heading": "Featured Collection",
-      "description": "Selected materials from our archive.",
+      "description": "A hand-picked selection of preserved designs, source samples and project records.",
       "limit": 4
     },
-
     "recent": {
       "enabled": true,
-      "heading": "Recently Added",
-      "description": "Discover the latest additions to the collection.",
-      "limit": 5
+      "heading": "More from the Archive",
+      "description": "Other records and materials from the collection.",
+      "limit": 3
     },
-
     "about": {
       "enabled": true,
       "heading": "About This Archive",
       "description": "Learn about the archive, its purpose, history and the people behind it.",
       "buttonLabel": "Learn More"
     },
-
     "contact": {
       "enabled": true,
       "heading": "Get in Touch",
