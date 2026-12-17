@@ -8,7 +8,15 @@
       "title": "First Design Sketches",
       "description": "Early visual experiments created in CorelDRAW. These include a retro-inspired machine and coding-style direction that was explored during the first design stage but was not used in the final identity.",
       "html": "archive/folder/item-2.html",
-      "assets": [],
+      "assets": [
+        {
+          "role": "preview",
+          "label": "Retro-style design sketch",
+          "path": "data/archive/folder/media/6-11-2024-retro-style-sketch.jpg",
+          "format": ".jpg",
+          "dateLabelFromFilename": "6-11-2024"
+        }
+      ],
       "plannedAssets": [
         {
           "role": "original",
@@ -35,7 +43,15 @@
       "title": "Logo Development",
       "description": "The project's logo in its original SVG format, documenting the visual identity developed after the earliest sketches.",
       "html": "archive/folder/item-3.html",
-      "assets": [],
+      "assets": [
+        {
+          "role": "preview",
+          "label": "Logo image preview (PNG; original SVG not supplied)",
+          "path": "data/archive/folder/media/11_11_2024_logo.png",
+          "format": ".png",
+          "dateLabelFromFilename": "11_11_2024"
+        }
+      ],
       "plannedAssets": [
         {
           "role": "original",
@@ -61,7 +77,15 @@
       "title": "First WordPress Website",
       "description": "The earliest WordPress-based website files. The original backup or export can be added here, with its historical date recorded from the available file and backup metadata.",
       "html": "archive/folder/item-4.html",
-      "assets": [],
+      "assets": [
+        {
+          "role": "source-sample",
+          "label": "WordPress Author Page template (PHP)",
+          "path": "data/archive/folder/media/7_10_2024_author-php.php",
+          "format": ".php",
+          "dateLabelFromFilename": "7_10_2024"
+        }
+      ],
       "plannedAssets": [
         {
           "role": "original",
@@ -90,7 +114,15 @@
       "title": "Domain Registration",
       "description": "Screenshots and records related to the original domain purchase and registration. These materials can help establish when the project first secured its web address.",
       "html": "archive/folder/item-5.html",
-      "assets": [],
+      "assets": [
+        {
+          "role": "document",
+          "label": "Domain-related placeholder PDF (not yet verified as registration proof)",
+          "path": "data/archive/folder/media/10-20-2024-aprox-domain_placeholder_PDF.pdf",
+          "format": ".pdf",
+          "dateLabelFromFilename": "10-20-2024"
+        }
+      ],
       "plannedAssets": [
         {
           "role": "evidence",
@@ -119,7 +151,15 @@
       "title": "First Nginx Website Version",
       "description": "The earliest preserved website version after the transition to an Nginx-based environment. The original index.html and, if available, the surrounding site files can be included.",
       "html": "archive/folder/item-6.html",
-      "assets": [],
+      "assets": [
+        {
+          "role": "source",
+          "label": "Preserved Nginx-era index.html",
+          "path": "data/archive/folder/media/12-15-2024-nginx-index.html",
+          "format": ".html",
+          "dateLabelFromFilename": "12-15-2024"
+        }
+      ],
       "plannedAssets": [
         {
           "role": "original",
