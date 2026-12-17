@@ -26,11 +26,11 @@
   "about": {
     "archive": {
       "name": "CipherBan",
-      "subtitle": "Project history and development documentation.",
+      "subtitle": "Historical documentation and development records of CipherBan.",
       "description": "A digital record of the website's origins, development and technical evolution. The collection includes original source code, HTML, CSS, JavaScript, interface designs, logos, branding, layouts, infrastructure records and previous versions. It documents the project's structure, revisions and development history.",
       "image": "https://konstantinekadaria.github.io/my-archive/data/archive/folder/media/cbarch.png",
       "established": "2024",
-      "type": "Independent digital project",
+      "type": "Project archive",
       "status": "Active"
     },
     "owner": {
@@ -104,9 +104,9 @@
       ]
     },
     "organization": {
-      "heading": "Project Organization",
-      "name": "My Archive",
-      "type": "Independent digital initiative",
+      "heading": "Project Identity",
+      "name": "CipherBan",
+      "type": "Independent digital project",
       "description": "An independently developed digital project. Its development, technical infrastructure, administration and documentation are managed as part of the project's ongoing activities. No separate corporate or institutional affiliation is specified.",
       "website": "",
       "people": []
