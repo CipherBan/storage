@@ -1,6 +1,6 @@
 {
   "title": "Project History — Early Development Materials",
-  "description": "A structured index of the original materials that document the project's early design and technical development. Dates and files will be added or confirmed as the original records are collected.",
+  "description": "Selected visual and technical materials documenting the early development of CipherBan.",
   "items": [
     {
       "id": "history-first-sketches",
@@ -16,64 +16,23 @@
           "format": ".jpg",
           "dateLabelFromFilename": "6-11-2024"
         }
-      ],
-      "plannedAssets": [
-        {
-          "role": "original",
-          "label": "Original CorelDRAW project file",
-          "formats": [
-            ".cdr"
-          ]
-        },
-        {
-          "role": "preview",
-          "label": "Image preview of the original sketches",
-          "formats": [
-            ".png",
-            ".jpg",
-            ".webp"
-          ]
-        }
-      ],
-      "dateStatus": "Filename date recorded; creation date unverified.",
-      "dateLabel": "2024-06-11",
-      "dateNote": "Date supplied in the filename. It may represent the file's last-modified or reference date; original creation date is not established."
+      ]
     },
     {
       "id": "history-logo-svg",
       "year": 2024,
       "title": "Logo Development",
-      "description": "A preserved PNG preview of the project's logo, documenting a stage of the visual identity. The original editable SVG file has not been supplied.",
+      "description": "Logo artwork documenting a stage in the development of CipherBan's visual identity.",
       "html": "archive/folder/item-3.html",
       "assets": [
         {
           "role": "preview",
-          "label": "Logo image preview (PNG; original SVG not supplied)",
+          "label": "CipherBan logo artwork",
           "path": "data/archive/folder/media/11_11_2024_logo.png",
           "format": ".png",
           "dateLabelFromFilename": "11_11_2024"
         }
-      ],
-      "plannedAssets": [
-        {
-          "role": "original",
-          "label": "Original vector logo",
-          "formats": [
-            ".svg"
-          ]
-        },
-        {
-          "role": "preview",
-          "label": "Rendered logo preview",
-          "formats": [
-            ".png",
-            ".webp"
-          ]
-        }
-      ],
-      "dateStatus": "Filename date recorded; creation date unverified.",
-      "dateLabel": "2024-11-11",
-      "dateNote": "Date supplied in the filename. The available file is a PNG preview, not the original SVG; original creation date is not established."
+      ]
     },
     {
       "id": "history-first-wordpress",
@@ -89,75 +48,34 @@
           "format": ".php",
           "dateLabelFromFilename": "7_10_2024"
         }
-      ],
-      "plannedAssets": [
-        {
-          "role": "original",
-          "label": "WordPress backup or export",
-          "formats": [
-            ".zip",
-            ".wpress",
-            ".sql"
-          ]
-        },
-        {
-          "role": "preview",
-          "label": "Screenshots of the first website",
-          "formats": [
-            ".png",
-            ".jpg",
-            ".webp"
-          ]
-        }
-      ],
-      "dateStatus": "Filename date recorded for this PHP sample; it does not establish the start date of the WordPress website.",
-      "dateLabel": "2024-07-10",
-      "dateNote": "Date supplied in the filename and used here as the reference date for this PHP sample. It is not presented as the start date of the WordPress website."
+      ]
     },
     {
       "id": "history-domain-registration",
       "year": 2024,
-      "title": "Domain Registration",
-      "description": "A placeholder file is currently preserved for this entry. It is not verified as a purchase receipt or registration confirmation, so the domain registration date remains unconfirmed.",
+      "title": "Domain-related Document",
+      "description": "A domain-related document preserved among the project's early records.",
       "html": "archive/folder/item-5.html",
       "assets": [
         {
           "role": "document",
-          "label": "Domain-related placeholder PDF (not yet verified as registration proof)",
+          "label": "Domain-related PDF document",
           "path": "data/archive/folder/media/10-20-2024-aprox-domain_placeholder_PDF.pdf",
           "format": ".pdf",
           "dateLabelFromFilename": "10-20-2024"
         }
       ],
-      "plannedAssets": [
-        {
-          "role": "evidence",
-          "label": "Domain purchase or registration screenshots",
-          "formats": [
-            ".png",
-            ".jpg",
-            ".pdf"
-          ]
-        },
-        {
-          "role": "evidence",
-          "label": "Registration confirmation or receipt",
-          "formats": [
-            ".pdf",
-            ".eml",
-            ".png"
-          ]
-        }
-      ],
-      "dateStatus": "Approximate filename date only; registration date awaits confirmation and original evidence.",
-      "dateLabel": "2024-10-20",
-      "dateNote": "Approximate date supplied in the filename; the PDF is a placeholder and is not yet accepted as original registration evidence."
+      "tags": [
+        "history",
+        "domain",
+        "document"
+      ]
     },
     {
       "id": "history-first-nginx",
       "year": 2024,
-      "title": "Preserved Nginx-era HTML Sample",
-      "description": "A preserved index.html file associated with the project's Nginx-era website. It documents one implementation sample; it does not establish the first deployment or represent a complete website or server configuration.",
+      "title": "Nginx-era Website Sample",
+      "description": "An HTML page from the project's Nginx-era website, preserved as an example of its early web implementation.",
       "html": "archive/folder/item-6.html",
       "assets": [
         {
@@ -167,35 +85,7 @@
           "format": ".html",
           "dateLabelFromFilename": "12-15-2024"
         }
-      ],
-      "plannedAssets": [
-        {
-          "role": "original",
-          "label": "Original index.html",
-          "formats": [
-            ".html"
-          ]
-        },
-        {
-          "role": "original",
-          "label": "Complete first website version",
-          "formats": [
-            ".zip"
-          ]
-        },
-        {
-          "role": "preview",
-          "label": "Screenshot or rendered preview",
-          "formats": [
-            ".png",
-            ".jpg",
-            ".webp"
-          ]
-        }
-      ],
-      "dateStatus": "Filename date recorded; first creation or deployment date unverified.",
-      "dateLabel": "2024-12-15",
-      "dateNote": "Date supplied in the filename. It may reflect the file's last-modified or reference date; the site's first deployment or creation may be earlier."
+      ]
     }
   ]
 }
