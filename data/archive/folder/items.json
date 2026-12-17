@@ -4,7 +4,7 @@
   "items": [
     {
       "id": "history-first-sketches",
-      "year": null,
+      "year": 2024,
       "title": "First Design Sketches",
       "description": "Early visual experiments created in CorelDRAW. These include a retro-inspired machine and coding-style direction that was explored during the first design stage but was not used in the final identity.",
       "html": "archive/folder/item-2.html",
@@ -35,11 +35,13 @@
           ]
         }
       ],
-      "dateStatus": "To be confirmed from the original files."
+      "dateStatus": "Filename date recorded; creation date unverified.",
+      "dateLabel": "2024-06-11",
+      "dateNote": "Date supplied in the filename. It may represent the file's last-modified or reference date; original creation date is not established."
     },
     {
       "id": "history-logo-svg",
-      "year": null,
+      "year": 2024,
       "title": "Logo Development",
       "description": "The project's logo in its original SVG format, documenting the visual identity developed after the earliest sketches.",
       "html": "archive/folder/item-3.html",
@@ -69,13 +71,15 @@
           ]
         }
       ],
-      "dateStatus": "To be confirmed from the original file and its history."
+      "dateStatus": "Filename date recorded; creation date unverified.",
+      "dateLabel": "2024-11-11",
+      "dateNote": "Date supplied in the filename. The available file is a PNG preview, not the original SVG; original creation date is not established."
     },
     {
       "id": "history-first-wordpress",
-      "year": null,
-      "title": "First WordPress Website",
-      "description": "The earliest WordPress-based website files. The original backup or export can be added here, with its historical date recorded from the available file and backup metadata.",
+      "year": 2024,
+      "title": "WordPress Development Sample",
+      "description": "A preserved PHP page template for a WordPress Author Page. This sample documents part of the WordPress development work, but does not by itself establish the first WordPress website or the earliest theme. An earlier theme archive may provide stronger evidence if found.",
       "html": "archive/folder/item-4.html",
       "assets": [
         {
@@ -106,11 +110,13 @@
           ]
         }
       ],
-      "dateStatus": "Historical date to be taken from the original backup or reliable records."
+      "dateStatus": "Filename date recorded; earlier WordPress theme or site files may exist.",
+      "dateLabel": "2024-07-10",
+      "dateNote": "Date supplied in the filename. It may be a last-modified or reference date for this PHP sample, not the start date of the WordPress website."
     },
     {
       "id": "history-domain-registration",
-      "year": null,
+      "year": 2024,
       "title": "Domain Registration",
       "description": "Screenshots and records related to the original domain purchase and registration. These materials can help establish when the project first secured its web address.",
       "html": "archive/folder/item-5.html",
@@ -143,11 +149,13 @@
           ]
         }
       ],
-      "dateStatus": "Registration date to be transcribed from the original records."
+      "dateStatus": "Approximate filename date only; registration date awaits confirmation and original evidence.",
+      "dateLabel": "2024-10-20",
+      "dateNote": "Approximate date supplied in the filename; the PDF is a placeholder and is not yet accepted as original registration evidence."
     },
     {
       "id": "history-first-nginx",
-      "year": null,
+      "year": 2024,
       "title": "First Nginx Website Version",
       "description": "The earliest preserved website version after the transition to an Nginx-based environment. The original index.html and, if available, the surrounding site files can be included.",
       "html": "archive/folder/item-6.html",
@@ -185,7 +193,9 @@
           ]
         }
       ],
-      "dateStatus": "Version date to be established from the original files or repository history."
+      "dateStatus": "Filename date recorded; first creation or deployment date unverified.",
+      "dateLabel": "2024-12-15",
+      "dateNote": "Date supplied in the filename. It may reflect the file's last-modified or reference date; the site's first deployment or creation may be earlier."
     }
   ]
 }
