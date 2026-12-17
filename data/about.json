@@ -23,18 +23,16 @@
   ],
   "searchText": "Project background, origins, development history, founder, technical architecture, original website versions, source code, branding, privacy approach and objectives.",
   "featured": false,
-
   "about": {
     "archive": {
       "name": "CipherBan",
       "subtitle": "Project history and development documentation.",
       "description": "A digital record of the website's origins, development and technical evolution. The collection includes original source code, HTML, CSS, JavaScript, interface designs, logos, branding, layouts, infrastructure records and previous versions. It documents the project's structure, revisions and development history.",
-      "image": "https://konstantinekadaria.github.io/my-archive/data/archive/folder/media/cbarch.png",
+      "image": "https://konstantinekadaria.github.io/my-archive/data/archive/folder/media/11_11_2024_logo.png",
       "established": "2024",
       "type": "Independent digital project",
       "status": "Active"
     },
-
     "owner": {
       "heading": "Project Founder",
       "name": "Konstantine Kadaria",
@@ -44,7 +42,6 @@
       "website": "",
       "location": "Georgia"
     },
-    
     "history": {
       "heading": "Project History",
       "text": "The project began in 2024 with the development of its first website. What started as a WordPress-based implementation gradually evolved into a custom web application. Over the following years, development expanded to cover content sharing, account management, advertising, cryptocurrency-related functionality and a privacy-focused architecture separating user accounts from public channels and profiles. The project continues to evolve through ongoing technical development, infrastructure improvements and the establishment of its public presence.",
@@ -106,7 +103,6 @@
         }
       ]
     },
-
     "organization": {
       "heading": "Project Organization",
       "name": "My Archive",
@@ -115,7 +111,6 @@
       "website": "",
       "people": []
     },
-
     "collection": {
       "heading": "Development Records",
       "description": "The collection documents the website's technical structure, visual identity, original implementations and subsequent modifications. It includes development materials from different stages of the project's lifecycle.",
@@ -131,12 +126,10 @@
       ],
       "approach": "Materials are organized to maintain historical context, identify development stages and preserve original implementations. Where available, records may include dates, versions, descriptions and related technical references."
     },
-
     "mission": {
       "heading": "Project Objectives",
       "text": "To preserve the project's development history, maintain access to original technical materials and document its evolution. The underlying platform concept also emphasizes accessible content, advertising-based monetization and the protection of users' personal data and identities."
     },
-
     "sections": [
       {
         "heading": "Original Concept",
