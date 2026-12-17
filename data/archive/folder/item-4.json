@@ -1,6 +1,6 @@
 {
   "title": "WordPress Development",
-  "description": "A preserved PHP template for a WordPress Author Page, documenting part of the project's early website development.",
+  "description": "A custom WordPress page template titled “Author Page.” The PHP file builds an interface for drafting content or uploading a file, with fields for a login code, an encryption action and a combined key. It documents an early experiment in bringing content creation and protected file sharing into the project.",
   "tags": [
     "history",
     "WordPress",
@@ -12,6 +12,6 @@
     "PHP template",
     "WordPress development"
   ],
-  "searchText": "WordPress Author Page PHP template and early website development.",
+  "searchText": "WordPress Author Page PHP template draft content file upload login code encryption combined key.",
   "featured": true
 }
