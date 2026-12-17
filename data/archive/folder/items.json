@@ -1,0 +1,151 @@
+{
+  "title": "Project History — Early Development Materials",
+  "description": "A structured index of the original materials that document the project's early design and technical development. Dates and files will be added or confirmed as the original records are collected.",
+  "items": [
+    {
+      "id": "history-first-sketches",
+      "year": null,
+      "title": "First Design Sketches",
+      "description": "Early visual experiments created in CorelDRAW. These include a retro-inspired machine and coding-style direction that was explored during the first design stage but was not used in the final identity.",
+      "html": "archive/folder/item-2.html",
+      "assets": [],
+      "plannedAssets": [
+        {
+          "role": "original",
+          "label": "Original CorelDRAW project file",
+          "formats": [
+            ".cdr"
+          ]
+        },
+        {
+          "role": "preview",
+          "label": "Image preview of the original sketches",
+          "formats": [
+            ".png",
+            ".jpg",
+            ".webp"
+          ]
+        }
+      ],
+      "dateStatus": "To be confirmed from the original files."
+    },
+    {
+      "id": "history-logo-svg",
+      "year": null,
+      "title": "Logo Development",
+      "description": "The project's logo in its original SVG format, documenting the visual identity developed after the earliest sketches.",
+      "html": "archive/folder/item-3.html",
+      "assets": [],
+      "plannedAssets": [
+        {
+          "role": "original",
+          "label": "Original vector logo",
+          "formats": [
+            ".svg"
+          ]
+        },
+        {
+          "role": "preview",
+          "label": "Rendered logo preview",
+          "formats": [
+            ".png",
+            ".webp"
+          ]
+        }
+      ],
+      "dateStatus": "To be confirmed from the original file and its history."
+    },
+    {
+      "id": "history-first-wordpress",
+      "year": null,
+      "title": "First WordPress Website",
+      "description": "The earliest WordPress-based website files. The original backup or export can be added here, with its historical date recorded from the available file and backup metadata.",
+      "html": "archive/folder/item-4.html",
+      "assets": [],
+      "plannedAssets": [
+        {
+          "role": "original",
+          "label": "WordPress backup or export",
+          "formats": [
+            ".zip",
+            ".wpress",
+            ".sql"
+          ]
+        },
+        {
+          "role": "preview",
+          "label": "Screenshots of the first website",
+          "formats": [
+            ".png",
+            ".jpg",
+            ".webp"
+          ]
+        }
+      ],
+      "dateStatus": "Historical date to be taken from the original backup or reliable records."
+    },
+    {
+      "id": "history-domain-registration",
+      "year": null,
+      "title": "Domain Registration",
+      "description": "Screenshots and records related to the original domain purchase and registration. These materials can help establish when the project first secured its web address.",
+      "html": "archive/folder/item-5.html",
+      "assets": [],
+      "plannedAssets": [
+        {
+          "role": "evidence",
+          "label": "Domain purchase or registration screenshots",
+          "formats": [
+            ".png",
+            ".jpg",
+            ".pdf"
+          ]
+        },
+        {
+          "role": "evidence",
+          "label": "Registration confirmation or receipt",
+          "formats": [
+            ".pdf",
+            ".eml",
+            ".png"
+          ]
+        }
+      ],
+      "dateStatus": "Registration date to be transcribed from the original records."
+    },
+    {
+      "id": "history-first-nginx",
+      "year": null,
+      "title": "First Nginx Website Version",
+      "description": "The earliest preserved website version after the transition to an Nginx-based environment. The original index.html and, if available, the surrounding site files can be included.",
+      "html": "archive/folder/item-6.html",
+      "assets": [],
+      "plannedAssets": [
+        {
+          "role": "original",
+          "label": "Original index.html",
+          "formats": [
+            ".html"
+          ]
+        },
+        {
+          "role": "original",
+          "label": "Complete first website version",
+          "formats": [
+            ".zip"
+          ]
+        },
+        {
+          "role": "preview",
+          "label": "Screenshot or rendered preview",
+          "formats": [
+            ".png",
+            ".jpg",
+            ".webp"
+          ]
+        }
+      ],
+      "dateStatus": "Version date to be established from the original files or repository history."
+    }
+  ]
+}
