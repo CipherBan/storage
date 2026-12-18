@@ -1,20 +1,23 @@
 {
   "title": "CipherBan Website — Public Showcase",
-  "description": "A Wayback Machine capture record for the publicly accessible CipherBan website on 17 December 2026. The Save Page Now process reported downloading 95 page elements, preserving a dated reference to the site's public-facing presentation.",
+  "description": "Two Internet Archive captures documenting the publicly accessible CipherBan website. The 18 December 2026 /info capture is the verified working replay; the earlier 17 December 2026 capture is retained as historical evidence. Save Page Now reported downloading 42 elements for the newer capture.",
   "tags": [
     "history",
     "CipherBan",
     "website",
     "public showcase",
-    "Internet Archive"
+    "Internet Archive",
+    "Wayback Machine"
   ],
   "keywords": [
     "CipherBan website",
     "public showcase",
     "Wayback Machine",
     "Internet Archive",
-    "2026 capture"
+    "2026 capture",
+    "info page",
+    "working archive replay"
   ],
-  "searchText": "CipherBan public website showcase captured by the Internet Archive Wayback Machine on 17 December 2026.",
+  "searchText": "CipherBan public website and info page captured by the Internet Archive Wayback Machine on 18 December 2026. The newer replay is verified to load correctly; the earlier 17 December 2026 capture is preserved for comparison.",
   "featured": true
 }
