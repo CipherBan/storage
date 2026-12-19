@@ -1,21 +1,22 @@
 {
   "title": "GitHub Integration — Cloudflare Website",
-  "description": "Integration workspace for connecting the original Key Tools GitHub repository to Cloudflare Pages and embedding its deployment in the archive.",
+  "description": "Item 8 embeds the live Key Tools application directly from its original GitHub repository using jsDelivr CDN. Its HTML, JavaScript, CSS and cryptographic libraries are loaded by the dedicated iframe; no source is copied into my-storage. Cloudflare integration is planned after development.",
   "tags": [
     "Key Tools",
     "GitHub",
-    "Cloudflare Pages",
+    "jsDelivr",
+    "CDN",
+    "iframe",
     "integration",
-    "deployment",
-    "iframe"
+    "Cloudflare (later)"
   ],
   "keywords": [
-    "GitHub integration",
-    "Cloudflare website",
-    "Cloudflare Pages deployment",
+    "GitHub repository integration",
     "Key Tools iframe",
-    "static site hosting"
+    "jsDelivr CDN",
+    "load HTML JavaScript CSS from GitHub",
+    "Cloudflare future deployment"
   ],
-  "searchText": "Item 8. Connect the original konstantinekadaria/key-tools GitHub repository to Cloudflare Pages. Embed the Cloudflare Pages deployment in a dedicated iframe inside the CipherBan Project Archive. No source copy in the archive.",
+  "searchText": "Item 8. Embed the original konstantinekadaria/key-tools application in archive/folder/item-8.html using a dedicated iframe whose src is https://cdn.jsdelivr.net/gh/konstantinekadaria/key-tools@main/index.html. The original index loads its own assets/styles.css, js/elliptic.js, js/crypto-js.js, js/input-loader.js and js/key-tools.js. No source code is copied. Cloudflare is a later deployment step after Key Tools development.",
   "featured": true
 }
