@@ -1,69 +1,70 @@
 <article class="archive-item cloudflare-integration-item" data-archive-item="github-cloudflare-key-tools">
   <header class="archive-item-header">
-    <p class="archive-item-kicker">Project integration · Deployment workspace</p>
+    <p class="archive-item-kicker">GitHub integration · Development workspace</p>
     <h1>GitHub Integration — Cloudflare Website</h1>
     <p>
-      A working space for connecting the Key Tools GitHub repository to
-      Cloudflare Pages. The original application remains in its own repository;
-      this archive item provides an embedded view after deployment.
+      Key Tools is loaded directly from its original GitHub repository through jsDelivr.
+      This iframe integration lets us develop and test the real application here without
+      copying its HTML, JavaScript, CSS, or cryptographic libraries into this repository.
+      Cloudflare integration comes later, after Key Tools development is complete.
     </p>
   </header>
 
-  <section class="archive-item-content">
-    <h2>Key Tools — embedded application</h2>
-    <p class="cloudflare-tool-status" id="key-tools-frame-status" role="status">
-      The Cloudflare Pages deployment URL has not been configured yet.
-      Once the GitHub repository is connected to Cloudflare Pages, its
-      deployment address will be placed in this iframe.
-    </p>
+  <section class="archive-item-content" aria-labelledby="key-tools-heading">
+    <div class="cloudflare-tool-heading">
+      <div>
+        <h2 id="key-tools-heading">Key Tools</h2>
+        <p class="cloudflare-tool-status" id="key-tools-frame-status" role="status">
+          Loading Key Tools from the GitHub repository CDN…
+        </p>
+      </div>
+      <a href="https://github.com/konstantinekadaria/key-tools" target="_blank" rel="noopener noreferrer">
+        View source repository
+      </a>
+    </div>
 
     <div class="cloudflare-tool-frame-wrap">
       <iframe
         id="key-tools-frame"
-        title="Key Tools application"
-        src="about:blank"
-        loading="lazy"
-        referrerpolicy="no-referrer"
-        sandbox="allow-scripts allow-forms allow-same-origin allow-downloads allow-modals allow-popups"
+        title="Key Tools — loaded from GitHub via jsDelivr CDN"
+        src="https://cdn.jsdelivr.net/gh/konstantinekadaria/key-tools@main/index.html"
+        loading="eager"
+        referrerpolicy="strict-origin-when-cross-origin"
+        sandbox="allow-scripts allow-same-origin allow-forms allow-modals allow-downloads allow-popups"
         allow="clipboard-read; clipboard-write">
       </iframe>
     </div>
+    <noscript>JavaScript must be enabled to use Key Tools.</noscript>
   </section>
 
   <section class="archive-item-content">
-    <h2>Deployment source</h2>
+    <h2>Integration architecture</h2>
     <dl class="cloudflare-integration-details">
       <div>
-        <dt>GitHub repository</dt>
+        <dt>Application source</dt>
         <dd><a href="https://github.com/konstantinekadaria/key-tools" target="_blank" rel="noopener noreferrer">konstantinekadaria/key-tools</a></dd>
       </div>
       <div>
-        <dt>Deployment platform</dt>
-        <dd>Cloudflare Pages — to be connected</dd>
+        <dt>CDN delivery</dt>
+        <dd>jsDelivr — GitHub repository, main branch</dd>
       </div>
       <div>
-        <dt>Application source</dt>
-        <dd>Original GitHub repository; no copy is maintained in this archive.</dd>
+        <dt>Embedded entry point</dt>
+        <dd><code>/index.html</code>, with its CSS, JavaScript and crypto libraries loaded by their existing relative paths.</dd>
+      </div>
+      <div>
+        <dt>Cloudflare</dt>
+        <dd>Not connected yet. Planned after Key Tools development is complete.</dd>
       </div>
     </dl>
-  </section>
-
-  <section class="archive-item-content">
-    <h2>Integration steps</h2>
-    <ol>
-      <li>Connect the <strong>key-tools</strong> repository to Cloudflare Pages.</li>
-      <li>Configure it as a static site with the repository root as the build output directory and no build command.</li>
-      <li>Wait for the first deployment and obtain its <code>*.pages.dev</code> address.</li>
-      <li>Set that address as the iframe source above and verify the application loads.</li>
-    </ol>
   </section>
 </article>
 
 <style>
 .cloudflare-integration-item {
-  max-width: 1000px;
+  max-width: 1100px;
   margin: 0 auto;
-  line-height: 1.7;
+  line-height: 1.65;
 }
 .cloudflare-integration-item .archive-item-kicker {
   color: var(--muted-color);
@@ -74,15 +75,28 @@
 .cloudflare-integration-item .archive-item-content {
   margin: 28px 0;
 }
+.cloudflare-integration-item .cloudflare-tool-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.cloudflare-integration-item .cloudflare-tool-heading h2 {
+  margin: 0;
+}
+.cloudflare-integration-item .cloudflare-tool-heading p {
+  margin: 4px 0 0;
+}
 .cloudflare-integration-item .cloudflare-tool-status {
-  padding: 12px 14px;
-  border: 1px solid var(--soft-border);
-  border-radius: 8px;
   color: var(--muted-color);
+  font-size: 13px;
 }
 .cloudflare-integration-item .cloudflare-tool-frame-wrap {
   width: 100%;
-  min-height: 720px;
+  height: min(82vh, 900px);
+  min-height: 650px;
   overflow: hidden;
   border: 1px solid var(--soft-border);
   border-radius: 10px;
@@ -91,7 +105,7 @@
 .cloudflare-integration-item #key-tools-frame {
   display: block;
   width: 100%;
-  height: 720px;
+  height: 100%;
   border: 0;
   background: #fff;
 }
@@ -115,10 +129,25 @@
   .cloudflare-integration-item .cloudflare-integration-details dd {
     margin-bottom: 10px;
   }
-  .cloudflare-integration-item .cloudflare-tool-frame-wrap,
-  .cloudflare-integration-item #key-tools-frame {
+  .cloudflare-integration-item .cloudflare-tool-frame-wrap {
     min-height: 620px;
-    height: 620px;
+    height: 75vh;
   }
 }
 </style>
+
+<script>
+(() => {
+  const frame = document.getElementById("key-tools-frame");
+  const status = document.getElementById("key-tools-frame-status");
+  if (!frame || !status) return;
+
+  frame.addEventListener("load", () => {
+    status.textContent = "Key Tools document loaded from the GitHub CDN.";
+  }, { once: true });
+
+  frame.addEventListener("error", () => {
+    status.textContent = "The CDN could not load Key Tools. Check the repository branch and CDN availability.";
+  });
+})();
+</script>
