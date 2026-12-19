@@ -1,0 +1,124 @@
+<article class="archive-item cloudflare-integration-item" data-archive-item="github-cloudflare-key-tools">
+  <header class="archive-item-header">
+    <p class="archive-item-kicker">Project integration · Deployment workspace</p>
+    <h1>GitHub Integration — Cloudflare Website</h1>
+    <p>
+      A working space for connecting the Key Tools GitHub repository to
+      Cloudflare Pages. The original application remains in its own repository;
+      this archive item provides an embedded view after deployment.
+    </p>
+  </header>
+
+  <section class="archive-item-content">
+    <h2>Key Tools — embedded application</h2>
+    <p class="cloudflare-tool-status" id="key-tools-frame-status" role="status">
+      The Cloudflare Pages deployment URL has not been configured yet.
+      Once the GitHub repository is connected to Cloudflare Pages, its
+      deployment address will be placed in this iframe.
+    </p>
+
+    <div class="cloudflare-tool-frame-wrap">
+      <iframe
+        id="key-tools-frame"
+        title="Key Tools application"
+        src="about:blank"
+        loading="lazy"
+        referrerpolicy="no-referrer"
+        sandbox="allow-scripts allow-forms allow-same-origin allow-downloads allow-modals allow-popups"
+        allow="clipboard-read; clipboard-write">
+      </iframe>
+    </div>
+  </section>
+
+  <section class="archive-item-content">
+    <h2>Deployment source</h2>
+    <dl class="cloudflare-integration-details">
+      <div>
+        <dt>GitHub repository</dt>
+        <dd><a href="https://github.com/konstantinekadaria/key-tools" target="_blank" rel="noopener noreferrer">konstantinekadaria/key-tools</a></dd>
+      </div>
+      <div>
+        <dt>Deployment platform</dt>
+        <dd>Cloudflare Pages — to be connected</dd>
+      </div>
+      <div>
+        <dt>Application source</dt>
+        <dd>Original GitHub repository; no copy is maintained in this archive.</dd>
+      </div>
+    </dl>
+  </section>
+
+  <section class="archive-item-content">
+    <h2>Integration steps</h2>
+    <ol>
+      <li>Connect the <strong>key-tools</strong> repository to Cloudflare Pages.</li>
+      <li>Configure it as a static site with the repository root as the build output directory and no build command.</li>
+      <li>Wait for the first deployment and obtain its <code>*.pages.dev</code> address.</li>
+      <li>Set that address as the iframe source above and verify the application loads.</li>
+    </ol>
+  </section>
+</article>
+
+<style>
+.cloudflare-integration-item {
+  max-width: 1000px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+.cloudflare-integration-item .archive-item-kicker {
+  color: var(--muted-color);
+  font-size: 13px;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+.cloudflare-integration-item .archive-item-content {
+  margin: 28px 0;
+}
+.cloudflare-integration-item .cloudflare-tool-status {
+  padding: 12px 14px;
+  border: 1px solid var(--soft-border);
+  border-radius: 8px;
+  color: var(--muted-color);
+}
+.cloudflare-integration-item .cloudflare-tool-frame-wrap {
+  width: 100%;
+  min-height: 720px;
+  overflow: hidden;
+  border: 1px solid var(--soft-border);
+  border-radius: 10px;
+  background: #fff;
+}
+.cloudflare-integration-item #key-tools-frame {
+  display: block;
+  width: 100%;
+  height: 720px;
+  border: 0;
+  background: #fff;
+}
+.cloudflare-integration-item .cloudflare-integration-details {
+  display: grid;
+  grid-template-columns: minmax(150px, 210px) 1fr;
+  gap: 10px 18px;
+}
+.cloudflare-integration-item .cloudflare-integration-details dt {
+  font-weight: 600;
+}
+.cloudflare-integration-item .cloudflare-integration-details dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 600px) {
+  .cloudflare-integration-item .cloudflare-integration-details {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+  .cloudflare-integration-item .cloudflare-integration-details dd {
+    margin-bottom: 10px;
+  }
+  .cloudflare-integration-item .cloudflare-tool-frame-wrap,
+  .cloudflare-integration-item #key-tools-frame {
+    min-height: 620px;
+    height: 620px;
+  }
+}
+</style>
