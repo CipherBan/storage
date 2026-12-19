@@ -3,7 +3,7 @@
     <p class="archive-item-kicker">GitHub integration · Development workspace</p>
     <h1>GitHub Integration — Cloudflare Website</h1>
     <p>
-      Key Tools is loaded directly from its original GitHub repository through jsDelivr.
+      Key Tools is loaded directly from its original GitHub repository through raw.githack.com.
       This iframe integration lets us develop and test the real application here without
       copying its HTML, JavaScript, CSS, or cryptographic libraries into this repository.
       Cloudflare integration comes later, after Key Tools development is complete.
@@ -26,8 +26,8 @@
     <div class="cloudflare-tool-frame-wrap">
       <iframe
         id="key-tools-frame"
-        title="Key Tools — loaded from GitHub via jsDelivr CDN"
-        src="https://cdn.jsdelivr.net/gh/konstantinekadaria/key-tools@main/index.html"
+        title="Key Tools — loaded from GitHub via raw.githack.com"
+        src="https://raw.githack.com/konstantinekadaria/key-tools/main/index.html"
         loading="eager"
         referrerpolicy="strict-origin-when-cross-origin"
         sandbox="allow-scripts allow-same-origin allow-forms allow-downloads allow-popups"
@@ -46,7 +46,7 @@
       </div>
       <div>
         <dt>CDN delivery</dt>
-        <dd>jsDelivr CDN — serves the public GitHub repository files with browser-compatible content types</dd>
+        <dd>raw.githack.com — serves the public GitHub repository files with browser-compatible content types</dd>
       </div>
       <div>
         <dt>Embedded entry point</dt>
@@ -167,7 +167,7 @@
   }, { once: true });
 
   frame.addEventListener("error", () => {
-    status.textContent = "The CDN could not load Key Tools. Check the repository branch and CDN availability.";
+    status.textContent = "The GitHub file host could not load Key Tools. Check the repository branch and host availability.";
   });
 })();
 </script>
