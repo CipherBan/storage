@@ -1,0 +1,21 @@
+{
+  "title": "GitHub Integration — Cloudflare Website",
+  "description": "Integration workspace for connecting the original Key Tools GitHub repository to Cloudflare Pages and embedding its deployment in the archive.",
+  "tags": [
+    "Key Tools",
+    "GitHub",
+    "Cloudflare Pages",
+    "integration",
+    "deployment",
+    "iframe"
+  ],
+  "keywords": [
+    "GitHub integration",
+    "Cloudflare website",
+    "Cloudflare Pages deployment",
+    "Key Tools iframe",
+    "static site hosting"
+  ],
+  "searchText": "Item 8. Connect the original konstantinekadaria/key-tools GitHub repository to Cloudflare Pages. Embed the Cloudflare Pages deployment in a dedicated iframe inside the CipherBan Project Archive. No source copy in the archive.",
+  "featured": true
+}
