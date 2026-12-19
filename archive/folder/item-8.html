@@ -3,7 +3,7 @@
     <p class="archive-item-kicker">GitHub integration · Development workspace</p>
     <h1>GitHub Integration — Cloudflare Website</h1>
     <p>
-      Key Tools is loaded directly from its original GitHub repository through raw.githack.com.
+      Key Tools is served directly by GitHub Pages from its original GitHub repository.
       This iframe integration lets us develop and test the real application here without
       copying its HTML, JavaScript, CSS, or cryptographic libraries into this repository.
       Cloudflare integration comes later, after Key Tools development is complete.
@@ -15,7 +15,7 @@
       <div>
         <h2 id="key-tools-heading">Key Tools</h2>
         <p class="cloudflare-tool-status" id="key-tools-frame-status" role="status">
-          Loading Key Tools from the GitHub-hosted HTML preview…
+          Loading Key Tools from GitHub Pages…
         </p>
       </div>
       <a href="https://github.com/konstantinekadaria/key-tools" target="_blank" rel="noopener noreferrer">
@@ -26,8 +26,8 @@
     <div class="cloudflare-tool-frame-wrap">
       <iframe
         id="key-tools-frame"
-        title="Key Tools — loaded from GitHub via raw.githack.com"
-        src="https://raw.githack.com/konstantinekadaria/key-tools/main/index.html"
+        title="Key Tools — hosted by GitHub Pages"
+        src="https://konstantinekadaria.github.io/key-tools/"
         loading="eager"
         referrerpolicy="strict-origin-when-cross-origin"
         sandbox="allow-scripts allow-same-origin allow-forms allow-modals allow-downloads allow-popups"
@@ -46,7 +46,7 @@
       </div>
       <div>
         <dt>CDN delivery</dt>
-        <dd>raw.githack.com — serves the public GitHub repository files with browser-compatible content types</dd>
+        <dd>GitHub Pages — publishes the public key-tools repository directly</dd>
       </div>
       <div>
         <dt>Embedded entry point</dt>
@@ -163,11 +163,11 @@
   if (!frame || !status) return;
 
   frame.addEventListener("load", () => {
-    status.textContent = "Key Tools document loaded from the GitHub CDN.";
+    status.textContent = "Key Tools document loaded from GitHub Pages.";
   }, { once: true });
 
   frame.addEventListener("error", () => {
-    status.textContent = "The GitHub file host could not load Key Tools. Check the repository branch and host availability.";
+    status.textContent = "GitHub Pages could not load Key Tools. Check the Pages deployment status.";
   });
 })();
 </script>
