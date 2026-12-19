@@ -99,7 +99,8 @@
   max-width: 100%;
   min-width: 0;
   height: min(82vh, 900px);
-  min-height: 650px;
+  min-height: min(650px, 82vh);
+  max-height: 900px;
   overflow: hidden;
   border: 1px solid var(--soft-border);
   border-radius: 10px;
@@ -143,8 +144,9 @@
     width: 100%;
     max-width: 100%;
     min-width: 0;
-    min-height: 620px;
+    min-height: min(620px, 75vh);
     height: 75vh;
+    max-height: 75vh;
   }
   .cloudflare-integration-item #key-tools-frame {
     width: 100%;
