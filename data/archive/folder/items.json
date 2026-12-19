@@ -95,6 +95,21 @@
         "public showcase",
         "Internet Archive"
       ]
+    },
+    {
+      "id": "github-cloudflare-key-tools",
+      "year": 2026,
+      "title": "GitHub Integration — Cloudflare Website",
+      "description": "Integration workspace for connecting the original Key Tools GitHub repository to Cloudflare Pages and embedding its deployment in the archive.",
+      "html": "archive/folder/item-8.html",
+      "tags": [
+        "Key Tools",
+        "GitHub",
+        "Cloudflare Pages",
+        "integration",
+        "deployment",
+        "iframe"
+      ]
     }
   ]
 }
