@@ -27,7 +27,7 @@
       "name": "About CipherBan",
       "subtitle": "A cryptographic platform for content publishing and communication.",
       "description": "This website is CipherBan's public information and documentation hub. It brings together project background, official updates, development history and selected records of the project's design and technical work.",
-      "image": "https://konstantinekadaria.github.io/my-archive/data/archive/folder/media/cbarch.png",
+      "image": "data/archive/folder/media/cbarch.png",
       "established": "2024",
       "type": "Project information and archive",
       "status": "Active"
@@ -36,7 +36,7 @@
       "heading": "Project Founder",
       "name": "Konstantine Kadaria",
       "role": "Founder and Administrator",
-      "photo": "https://konstantinekadaria.github.io/my-archive/data/site/social-image.png",
+      "photo": "data/site/social-image.png",
       "website": "",
       "location": "Zugdidi, Georgia",
       "biographySections": [
