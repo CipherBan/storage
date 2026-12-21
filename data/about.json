@@ -24,12 +24,12 @@
   "featured": false,
   "about": {
     "archive": {
-      "name": "CipherBan",
-      "subtitle": "Historical documentation and development records of CipherBan.",
-      "description": "The archive brings together visual identity work, website development materials and technical records from CipherBan's development.",
+      "name": "About CipherBan",
+      "subtitle": "A cryptographic platform for content publishing and communication.",
+      "description": "This website is CipherBan's public information and documentation hub. It brings together project background, official updates, development history and selected records of the project's design and technical work.",
       "image": "https://konstantinekadaria.github.io/my-archive/data/archive/folder/media/cbarch.png",
       "established": "2024",
-      "type": "Project archive",
+      "type": "Project information and archive",
       "status": "Active"
     },
     "owner": {
@@ -55,8 +55,8 @@
       ]
     },
     "history": {
-      "heading": "Project History",
-      "text": "Early development records include design explorations, logo artwork, a WordPress PHP template, a domain-related document and an HTML page from the Nginx-era website.",
+      "heading": "Development History",
+      "text": "The archive preserves selected records from CipherBan's development, including early visual concepts, logo work, website implementations and technical materials. These records provide context for how the project has evolved.",
       "milestones": [
         {
           "year": "2024",
@@ -86,16 +86,16 @@
       ]
     },
     "organization": {
-      "heading": "Project Identity",
+      "heading": "The Project",
       "name": "CipherBan",
       "type": "Independent digital project",
-      "description": "CipherBan is an independently developed digital project.",
+      "description": "CipherBan is a cryptographic platform for content publishing and communication.",
       "website": "",
       "people": []
     },
     "collection": {
-      "heading": "Development Records",
-      "description": "Explore selected design and technical records from CipherBan's development.",
+      "heading": "Project Archive",
+      "description": "A curated collection of historical materials documenting CipherBan's visual identity, website development and technical work.",
       "categories": [
         "Early design sketches",
         "Logo artwork",
@@ -103,16 +103,16 @@
         "Domain-related document",
         "Nginx-era HTML page"
       ],
-      "approach": "Each record includes a description and links to its associated preserved material."
+      "approach": "Records are presented with context and links to the preserved original materials where available."
     },
     "mission": {
-      "heading": "Purpose of This Archive",
-      "text": "This archive brings together visual, technical and documentary records from CipherBan's development in an organized collection for exploration and reference."
+      "heading": "Purpose of This Website",
+      "text": "This website serves as a central place to learn about CipherBan, follow official project news and explore selected records of its development. The archive is one part of the site, alongside project information and updates."
     },
     "sections": [
       {
         "heading": "Project Concept",
-        "text": "CipherBan was conceived as a platform where creators could publish and share content while controlling access to their work. Its original concept centred on free access for a limited user base, supported by advertising rather than the sale or exchange of users' personal information."
+        "text": "CipherBan's concept explores how cryptographic keys can be used to manage access to user-published content and communication. The project continues to develop its approach and implementation."
       }
     ],
     "relatedLinks": [
