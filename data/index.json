@@ -1,6 +1,6 @@
 {
-  "title": "Home",
-  "description": "Explore the history, design and development records of CipherBan.",
+  "title": "CipherBan Project Archive",
+  "description": "Official project information, news and selected records documenting CipherBan's design and development.",
   "tags": [
     "home",
     "archive",
@@ -12,14 +12,14 @@
     "recent",
     "archive"
   ],
-  "searchText": "CipherBan Project Archive homepage introduction and featured historical development records.",
+  "searchText": "CipherBan Project Archive — official project information, news, background and selected design and development records.",
   "featured": false,
   "home": {
     "welcome": {
       "enabled": true,
-      "heading": "Welcome to the CipherBan Project Archive",
-      "subtitle": "Preserving the history, design and development of CipherBan.",
-      "description": "This archive documents the evolution of CipherBan through original designs, source files, technical records, interface experiments and historical materials. It preserves selected evidence and earlier implementations as a reference for the project's development.",
+      "heading": "CipherBan Project Archive",
+      "subtitle": "A cryptographic platform for content publishing and communication.",
+      "description": "This website brings together information about CipherBan, official news, project developments and selected records of its design and technical history.",
       "image": "data/archive/folder/media/cbarch.png",
       "primaryButton": {
         "label": "Explore the Archive",
@@ -44,8 +44,8 @@
     },
     "about": {
       "enabled": true,
-      "heading": "About This Archive",
-      "description": "Explore the history, purpose and development of CipherBan.",
+      "heading": "About CipherBan",
+      "description": "Learn about the project, its purpose and its development.",
       "buttonLabel": "Learn More"
     },
     "contact": {
