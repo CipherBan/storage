@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "slug": "invitation-to-content-creators",
+      "type": "announcement",
+      "category": "Opportunity",
+      "date": "2026-12-23",
+      "title": "Invitation to content creators",
+      "summary": "CipherBan invites creators to contribute selected content for testing the platform’s publishing layouts and media presentation.",
+      "body": [
+        "CipherBan is inviting creators working with written posts, images, audio and video to participate in the development of its content publishing platform.",
+        "We are looking for a variety of real creative work and content formats to help test website layouts, media presentation and publishing interfaces. Selected submissions may be added to the website for layout and functionality testing, with the creator’s permission and appropriate attribution.",
+        "If you would like to participate, send a link to your public creator profile or portfolio, a brief introduction, and examples of the content you would like to share. Please submit only material you own or have permission to share. Do not include passwords, private media or other sensitive information.",
+        "Use one of these email subjects: POST for written content, IMAGE for visual work, AUDIO for sound or music, VIDEO for video content, or MEDIA for mixed formats.",
+        "CipherBan will review the submissions and contact selected creators to confirm the content and the terms of its use before it is published. To participate, email:"
+      ],
+      "contactEmail": "submissions@cipherban.com"
+    },
+    {
+      "slug": "github-repositories-for-cipherban-utilities",
+      "type": "news",
+      "category": "Development",
+      "date": "2026-12-23",
+      "title": "GitHub repositories for CipherBan utility applications",
+      "summary": "CipherBan has chosen to maintain its own utility applications in GitHub repositories, with plans for default system tools and optional third-party utilities.",
+      "body": [
+        "CipherBan has decided to use its GitHub organization to maintain and develop utility applications intended for integration with its platform.",
+        "Applications developed and maintained by CipherBan are planned to serve as the platform’s default system utilities. The repository-based approach will help organize their source code, development history and updates independently from the main website.",
+        "CipherBan also plans to support optional utility applications developed by third parties. These applications will be subject to review by the website administration before being made available through the platform.",
+        "The integration and review process is still under development. Further details about supported utilities and how third-party developers can participate will be published as the project progresses."
+      ]
+    }
+  ]
+}
