@@ -4,19 +4,23 @@
   "projectLinks": [
     {
       "label": "Official website",
-      "url": "https://cipherban.com/"
+      "url": "https://cipherban.com/",
+      "description": "CipherBan’s public website."
     },
     {
       "label": "Development website",
-      "url": "https://cipherban.pages.dev/"
+      "url": "https://cipherban.pages.dev/",
+      "description": "Explore the platform in its development environment."
     },
     {
       "label": "GitHub organization",
-      "url": "https://github.com/CipherBan"
+      "url": "https://github.com/CipherBan",
+      "description": "CipherBan’s source repositories and development activity."
     },
     {
       "label": "LinkedIn",
-      "url": "https://www.linkedin.com/company/cipherban"
+      "url": "https://www.linkedin.com/company/cipherban",
+      "description": "CipherBan’s project page."
     }
   ],
   "repositories": [

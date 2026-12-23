@@ -1,6 +1,6 @@
 {
-  "title": "Contact",
-  "description": "Public profiles and project links for Konstantine Kadaria and CipherBan.",
+  "title": "Contacts",
+  "description": "Public contact and profile links for CipherBan and its founder.",
   "tags": [
     "contact",
     "profiles",
@@ -20,12 +20,11 @@
   "featured": false,
   "contact": {
     "enabled": true,
-    "heading": "Connect & Explore",
-    "intro": "Public profiles and CipherBan project links.",
+    "heading": "Contacts",
+    "intro": "Connect with the founder or explore CipherBan’s official project resources.",
     "owner": {
       "name": "Konstantine Kadaria",
-      "role": "Founder · Artist · Independent Digital Creator",
-      "organization": "Personal profile",
+      "role": "Founder and Administrator",
       "photo": "data/site/media/social-image.png",
       "location": "Zugdidi, Georgia"
     },
@@ -34,30 +33,35 @@
         "label": "GitHub",
         "platform": "Personal development profile",
         "url": "https://github.com/konstantinekadaria",
-        "description": "Code, repositories and development activity."
+        "description": "Personal repositories and development activity."
       },
       {
         "label": "LinkedIn",
         "platform": "Professional profile",
         "url": "https://ge.linkedin.com/in/konstantine-kadaria-0511b2453",
-        "description": "Professional background and public profile."
+        "description": "Professional profile and contact."
       }
     ],
     "additionalLinks": [
       {
-        "label": "CipherBan Website",
+        "label": "Official website",
+        "url": "https://cipherban.com/",
+        "description": "CipherBan’s public website."
+      },
+      {
+        "label": "Development website",
         "url": "https://cipherban.pages.dev/",
-        "description": "Explore the live static website and its public-facing pages."
+        "description": "Explore the platform in its development environment."
       },
       {
-        "label": "CipherBan on LinkedIn",
-        "url": "https://www.linkedin.com/company/cipherban",
-        "description": "The project's company page and public updates."
-      },
-      {
-        "label": "CipherBan on GitHub",
+        "label": "GitHub organization",
         "url": "https://github.com/CipherBan",
-        "description": "CipherBan's GitHub organization."
+        "description": "CipherBan’s source repositories and development activity."
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/company/cipherban",
+        "description": "CipherBan’s project page."
       }
     ]
   }
