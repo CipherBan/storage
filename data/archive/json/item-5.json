@@ -13,6 +13,8 @@
   ],
   "searchText": "Domain-related document from the project's early records.",
   "featured": true,
+  "cardThumbnail": "data/archive/thumbnails/pdf.webp",
+  "thumbnailStyle": "illustration",
   "blocks": [
     {
       "type": "heading",

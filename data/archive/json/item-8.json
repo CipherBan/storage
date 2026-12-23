@@ -19,6 +19,8 @@
   ],
   "searchText": "Key Tools CipherBan GitHub Pages https://cipherban.github.io/key-tools/ source repository https://github.com/CipherBan/key-tools iframe integration.",
   "featured": true,
+  "cardThumbnail": "data/archive/thumbnails/integration.webp",
+  "thumbnailStyle": "illustration",
   "blocks": [
     {
       "type": "heading",

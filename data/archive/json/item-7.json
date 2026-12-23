@@ -20,6 +20,8 @@
   ],
   "searchText": "CipherBan public website and info page captured by the Internet Archive Wayback Machine on 18 December 2026. The newer replay is verified to load correctly; the earlier 17 December 2026 capture is preserved for comparison.",
   "featured": true,
+  "cardThumbnail": "data/archive/thumbnails/internet-archive.svg",
+  "thumbnailStyle": "archive-logo",
   "blocks": [
     {
       "type": "heading",

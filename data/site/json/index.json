@@ -34,7 +34,7 @@
       "enabled": true,
       "heading": "Featured Collection",
       "description": "A hand-picked selection of preserved designs, source samples and project records.",
-      "limit": 4
+      "limit": 6
     },
     "recent": {
       "enabled": true,
