@@ -1,7 +1,7 @@
 {
   "title": "Nginx-era Website",
   "year": 2024,
-  "description": "An HTML page from an early website implementation. Its interface includes File, Template, Message, Contact and Stream sections, providing a snapshot of the website's structure and planned features.",
+  "description": "A preserved December 2024 HTML page from CipherBan’s Nginx-era website, documenting the planned navigation, modular content areas and early communication features.",
   "tags": [
     "history",
     "Nginx",
@@ -11,18 +11,29 @@
   "keywords": [
     "index.html",
     "website sample",
-    "infrastructure"
+    "Nginx",
+    "navigation",
+    "chat interface",
+    "mobile layout"
   ],
-  "searchText": "Nginx-era website HTML page and early web implementation.",
+  "searchText": "Nginx-era website HTML page; File, Template, Message, Contact and Stream navigation; mobile chat and modular layout; December 2024.",
   "featured": true,
   "blocks": [
     {
       "type": "heading",
-      "text": "HTML source code"
+      "text": "Interface structure"
     },
     {
       "type": "paragraph",
-      "text": "The preserved HTML source is shown as plain text for inspection. Tags and scripts are not executed."
+      "text": "The page defines File, Template, Message, Contact and Stream sections alongside an information panel. Its three-column structure includes a central workspace, advertising placeholders and a chat area; it also includes controls for mobile chat and full-screen viewing."
+    },
+    {
+      "type": "heading",
+      "text": "Preserved HTML source"
+    },
+    {
+      "type": "paragraph",
+      "text": "The sample is preserved as HTML markup. Its referenced JavaScript files are not included in this record, so it is not a runnable copy of the original website. The archive displays the source as text rather than executing it."
     },
     {
       "type": "source",
@@ -33,14 +44,6 @@
       "type": "download",
       "path": "data/archive/media/12-15-2024-nginx-index.html",
       "label": "Download HTML file"
-    },
-    {
-      "type": "heading",
-      "text": "Interface structure"
-    },
-    {
-      "type": "paragraph",
-      "text": "The early page contains File, Template, Message, Contact and Stream sections, alongside an information panel, central content area, side panels and footer."
     }
   ]
 }

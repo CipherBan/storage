@@ -1,7 +1,7 @@
 {
   "title": "WordPress Development",
   "year": 2024,
-  "description": "A preserved PHP template for a custom WordPress Author Page, documenting an early stage of CipherBan's website development and its custom page design.",
+  "description": "A preserved 2024 WordPress PHP template for an Author Page, illustrating early ideas for composing draft pages, uploading files and preparing encrypted content.",
   "tags": [
     "history",
     "WordPress",
@@ -11,18 +11,29 @@
   "keywords": [
     "Author Page",
     "PHP template",
-    "WordPress development"
+    "WordPress development",
+    "draft pages",
+    "file upload",
+    "encryption interface"
   ],
-  "searchText": "WordPress Author Page PHP template and early website development.",
+  "searchText": "WordPress Author Page PHP template with text composition, file upload, login code, encryption controls and combined key fields; 2024 early publishing interface.",
   "featured": true,
   "blocks": [
     {
       "type": "heading",
-      "text": "PHP source code"
+      "text": "Early publishing interface"
     },
     {
       "type": "paragraph",
-      "text": "This preserved PHP template is displayed as read-only text; it is never executed."
+      "text": "The Author Page template includes controls for a draft title, text composition and file upload. Both input modes include a login-code field, an Encrypt button and a read-only combined-key field. The sample documents interface design only; it does not contain the corresponding encryption implementation."
+    },
+    {
+      "type": "heading",
+      "text": "Preserved PHP source"
+    },
+    {
+      "type": "paragraph",
+      "text": "The original template is shown as read-only text for historical reference. PHP and embedded markup are not executed in this viewer."
     },
     {
       "type": "source",

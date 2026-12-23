@@ -1,7 +1,7 @@
 {
   "title": "CIPHERBAN — Trademark Registration Process",
   "date": "2026-12-14",
-  "description": "CIPHERBAN is undergoing trademark registration proceedings with Sakpatenti, the National Intellectual Property Center of Georgia. The application is recorded in the WIPO Global Brand Database under reference GE502026000142273. The process is ongoing.",
+  "description": "A record of CipherBan’s trademark application with Sakpatenti, the National Intellectual Property Center of Georgia, as documented on 14 December 2026. The recorded WIPO reference is GE502026000142273.",
   "tags": [
     "CIPHERBAN",
     "trademark",
@@ -22,11 +22,15 @@
   "blocks": [
     {
       "type": "heading",
-      "text": "Trademark status"
+      "text": "Application status — 14 December 2026"
     },
     {
       "type": "paragraph",
-      "text": "CIPHERBAN is undergoing trademark registration proceedings with Sakpatenti, the National Intellectual Property Center of Georgia."
+      "text": "The project record states that the CIPHERBAN application was pending with Sakpatenti as of 14 December 2026. This archived entry documents the application process, not a completed registration."
+    },
+    {
+      "type": "heading",
+      "text": "Official references"
     },
     {
       "type": "link",
@@ -34,21 +38,15 @@
       "url": "https://www.sakpatenti.gov.ge/en/"
     },
     {
-      "type": "paragraph",
-      "text": "A corresponding application record is available in the WIPO Global Brand Database under reference GE502026000142273."
-    },
-    {
       "type": "link",
-      "label": "WIPO Global Brand Database — application record",
+      "label": "WIPO Global Brand Database — GE502026000142273",
       "url": "https://branddb.wipo.int/en/similarname/brand/GE502026000142273"
     },
     {
       "type": "paragraph",
-      "text": "Status date: December 14, 2026."
-    },
-    {
-      "type": "paragraph",
-      "text": "Important: The registration process is ongoing. A pending application is not a completed trademark registration; registration requires a positive decision and entry in the relevant register."
+      "text": "Consult the official registers for the latest status; this archive entry is a dated project record."
     }
-  ]
+  ],
+  "showThumbnail": true,
+  "thumbnailPresentation": "logo"
 }

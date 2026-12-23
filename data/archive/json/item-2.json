@@ -1,7 +1,7 @@
 {
   "title": "Early Design Sketches",
   "year": 2024,
-  "description": "An early visual concept created in CorelDRAW, exploring a retro-inspired machine alongside coding-related elements. The sketch reflects one of the visual directions considered for CipherBan during its early development.",
+  "description": "An early CipherBan website interface concept created in CorelDRAW in 2024, using a retro-inspired visual style, a central mode selector, and a chat panel.",
   "tags": [
     "history",
     "design",
@@ -10,10 +10,13 @@
   ],
   "keywords": [
     "early design",
-    "retro-inspired sketch",
+    "retro-inspired interface",
+    "website mockup",
+    "mode selector",
+    "chat panel",
     "visual exploration"
   ],
-  "searchText": "Early design sketches; retro-inspired machine; coding-style direction; CorelDRAW.",
+  "searchText": "CorelDRAW early CipherBan website interface mockup; retro-inspired visual style; Encode and Open modes; chat panel; 2024.",
   "featured": true,
   "cardThumbnail": "data/archive/media/6-11-2024-retro-style-sketch.jpg",
   "thumbnailStyle": "sketch",
@@ -21,18 +24,22 @@
   "blocks": [
     {
       "type": "heading",
-      "text": "Early design sketch"
+      "text": "Early website interface concept"
+    },
+    {
+      "type": "paragraph",
+      "text": "The mockup explores a dark central workspace with contrasting green and yellow Encode/Open controls, a separate chat area, a header and footer, and reserved spaces for additional content. It preserves an early visual direction before the later website implementations."
     },
     {
       "type": "image",
       "path": "data/archive/media/6-11-2024-retro-style-sketch.jpg",
-      "alt": "Early retro-inspired design sketch",
-      "caption": "Early design sketch"
+      "alt": "CipherBan interface mockup with Encode and Open controls, chat panel and reserved content areas",
+      "caption": "Original CorelDRAW design sketch — 2024"
     },
     {
       "type": "download",
       "path": "data/archive/media/6-11-2024-retro-style-sketch.jpg",
-      "label": "Download image"
+      "label": "Download original design sketch"
     }
   ]
 }

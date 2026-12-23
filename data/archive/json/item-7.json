@@ -1,7 +1,7 @@
 {
   "title": "CipherBan Website — Public Showcase",
   "date": "2026-12-18",
-  "description": "Two Internet Archive captures documenting the publicly accessible CipherBan website. The 18 December 2026 /info capture is the verified working replay; the earlier 17 December 2026 capture is retained as historical evidence. Save Page Now reported downloading 42 elements for the newer capture.",
+  "description": "Two Internet Archive captures documenting the publicly accessible CipherBan development website on 17 and 18 December 2026. The later capture records the /info page, with a saved confirmation screenshot.",
   "tags": [
     "history",
     "CipherBan",
@@ -19,18 +19,18 @@
     "info page",
     "working archive replay"
   ],
-  "searchText": "CipherBan public website and info page captured by the Internet Archive Wayback Machine on 18 December 2026. The newer replay is verified to load correctly; the earlier 17 December 2026 capture is preserved for comparison.",
+  "searchText": "CipherBan public development website and /info page captured by the Internet Archive Wayback Machine on 17 and 18 December 2026. Save Page Now confirmation screenshot reports 42 downloaded elements on the later capture.",
   "featured": true,
   "cardThumbnail": "data/archive/thumbnails/internet-archive.svg",
   "thumbnailStyle": "archive-logo",
   "blocks": [
     {
       "type": "heading",
-      "text": "Latest verified Internet Archive capture"
+      "text": "18 December 2026 — information page"
     },
     {
       "type": "paragraph",
-      "text": "Captured on 18 December 2026 at 13:04:59 UTC. Archived page: /info. Save Page Now reported 42 downloaded elements; the replay was verified to load correctly."
+      "text": "The /info page was captured at 13:04:59 UTC. Save Page Now reported 42 downloaded elements, and the project record notes that the replay was checked successfully at the time."
     },
     {
       "type": "link",
@@ -39,7 +39,7 @@
     },
     {
       "type": "heading",
-      "text": "Save Page Now confirmation"
+      "text": "Capture confirmation"
     },
     {
       "type": "image",
@@ -54,11 +54,11 @@
     },
     {
       "type": "heading",
-      "text": "Earlier capture retained"
+      "text": "17 December 2026 — earlier website capture"
     },
     {
       "type": "paragraph",
-      "text": "The earlier 17 December 2026 capture (17:46:06 UTC; 95 downloaded elements) remains preserved as historical evidence."
+      "text": "The earlier capture was recorded at 17:46:06 UTC, with 95 downloaded elements reported. It is retained for comparison with the later capture."
     },
     {
       "type": "link",
@@ -67,12 +67,16 @@
     },
     {
       "type": "heading",
-      "text": "Original website"
+      "text": "Development website"
     },
     {
       "type": "link",
       "url": "https://cipherban.pages.dev/",
       "label": "CipherBan development website"
+    },
+    {
+      "type": "paragraph",
+      "text": "Archived replays document historical snapshots. Availability and replay behavior may change over time."
     }
   ]
 }
