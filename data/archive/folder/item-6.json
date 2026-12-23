@@ -13,5 +13,33 @@
     "infrastructure"
   ],
   "searchText": "Nginx-era website HTML page and early web implementation.",
-  "featured": true
+  "featured": true,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "HTML source code"
+    },
+    {
+      "type": "paragraph",
+      "text": "The preserved HTML source is shown as plain text for inspection. Tags and scripts are not executed."
+    },
+    {
+      "type": "source",
+      "path": "data/archive/folder/media/12-15-2024-nginx-index.html",
+      "label": "Nginx-era website HTML source"
+    },
+    {
+      "type": "download",
+      "path": "data/archive/folder/media/12-15-2024-nginx-index.html",
+      "label": "Download HTML file"
+    },
+    {
+      "type": "heading",
+      "text": "Interface structure"
+    },
+    {
+      "type": "paragraph",
+      "text": "The early page contains File, Template, Message, Contact and Stream sections, alongside an information panel, central content area, side panels and footer."
+    }
+  ]
 }
