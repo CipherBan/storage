@@ -1,0 +1,36 @@
+{
+  "projectName": "CipherBan",
+  "status": "In development",
+  "projectLinks": [
+    {
+      "label": "Official website",
+      "url": "https://cipherban.com/"
+    },
+    {
+      "label": "Development website",
+      "url": "https://cipherban.pages.dev/"
+    },
+    {
+      "label": "GitHub organization",
+      "url": "https://github.com/CipherBan"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/company/cipherban"
+    }
+  ],
+  "repositories": [
+    {
+      "label": "Information website",
+      "url": "https://github.com/CipherBan/cipherban.github.io"
+    },
+    {
+      "label": "Content storage",
+      "url": "https://github.com/CipherBan/storage"
+    },
+    {
+      "label": "Key Tools",
+      "url": "https://github.com/CipherBan/key-tools"
+    }
+  ]
+}
