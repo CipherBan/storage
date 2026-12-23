@@ -1,6 +1,6 @@
 {
   "title": "Contacts",
-  "description": "Public contact and profile links for CipherBan and its founder.",
+  "description": "General project contact and public profile links for CipherBan and its founder.",
   "tags": [
     "contact",
     "profiles",
@@ -16,12 +16,12 @@
     "CipherBan",
     "project website"
   ],
-  "searchText": "Public profiles for Konstantine Kadaria, based in Zugdidi, Georgia, and CipherBan project pages on GitHub, LinkedIn and the project website.",
+  "searchText": "Contact CipherBan at contact@cipherban.com. Public profiles for Konstantine Kadaria, based in Zugdidi, Georgia, and CipherBan project pages on GitHub, LinkedIn and the project website.",
   "featured": false,
   "contact": {
     "enabled": true,
     "heading": "Contacts",
-    "intro": "Connect with the founder or explore CipherBan’s official project resources.",
+    "intro": "Get in touch with CipherBan, connect with the founder or explore official project resources.",
     "owner": {
       "name": "Konstantine Kadaria",
       "role": "Founder and Administrator",
@@ -62,6 +62,13 @@
         "label": "LinkedIn",
         "url": "https://www.linkedin.com/company/cipherban",
         "description": "CipherBan’s project page."
+      }
+    ],
+    "methods": [
+      {
+        "label": "General inquiries",
+        "type": "email",
+        "value": "contact@cipherban.com"
       }
     ]
   }

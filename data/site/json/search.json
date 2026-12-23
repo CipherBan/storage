@@ -1,16 +1,16 @@
 {
-    "title": "Search the CipherBan Archive",
-    "description": "Explore CipherBan’s development records, design materials, documents and source samples. Search by keyword, year or title.",
-    "tags": [
-        "CipherBan",
-        "archive",
-        "project history"
-    ],
-    "keywords": [
-        "design",
-        "development",
-        "documents",
-        "source samples"
-    ],
-    "featured": false
+  "title": "Search the CipherBan Archive",
+  "description": "Find development records, design materials, documents and source samples by keyword, year or title.",
+  "tags": [
+    "CipherBan",
+    "archive",
+    "project history"
+  ],
+  "keywords": [
+    "design",
+    "development",
+    "documents",
+    "source samples"
+  ],
+  "featured": false
 }
