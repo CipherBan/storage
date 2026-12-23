@@ -1,5 +1,6 @@
 {
   "title": "Nginx-era Website",
+  "year": 2024,
   "description": "An HTML page from an early website implementation. Its interface includes File, Template, Message, Contact and Stream sections, providing a snapshot of the website's structure and planned features.",
   "tags": [
     "history",

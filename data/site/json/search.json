@@ -1,9 +1,16 @@
 {
-    "title": "Search Page",
-    "date": "2026-05-18",
-    "description": "A short description of this Search page.",
-    "tags": ["technology", "research"],
-    "keywords": ["web", "development"],
-    "searchText": "Additional text used for searching.",
+    "title": "Search the CipherBan Archive",
+    "description": "Explore CipherBan’s development records, design materials, documents and source samples. Search by keyword, year or title.",
+    "tags": [
+        "CipherBan",
+        "archive",
+        "project history"
+    ],
+    "keywords": [
+        "design",
+        "development",
+        "documents",
+        "source samples"
+    ],
     "featured": false
 }

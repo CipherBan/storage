@@ -1,5 +1,6 @@
 {
   "title": "GitHub Integration — Cloudflare Website",
+  "year": 2026,
   "description": "Key Tools is served from the CipherBan GitHub Pages project site and embedded in the archive. Its source and cryptographic libraries remain in the separate key-tools repository.",
   "tags": [
     "Key Tools",
