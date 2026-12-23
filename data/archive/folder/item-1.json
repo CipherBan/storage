@@ -18,5 +18,37 @@
   ],
   "searchText": "CIPHERBAN trademark application Sakpatenti Georgia WIPO Global Brand Database reference GE502026000142273 December 14 2026",
   "featured": false,
-  "thumbnail": "data/archive/folder/media/cbarch.png"
+  "thumbnail": "data/archive/folder/media/cbarch.png",
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Trademark status"
+    },
+    {
+      "type": "paragraph",
+      "text": "CIPHERBAN is undergoing trademark registration proceedings with Sakpatenti, the National Intellectual Property Center of Georgia."
+    },
+    {
+      "type": "link",
+      "label": "Sakpatenti — National Intellectual Property Center of Georgia",
+      "url": "https://www.sakpatenti.gov.ge/en/"
+    },
+    {
+      "type": "paragraph",
+      "text": "A corresponding application record is available in the WIPO Global Brand Database under reference GE502026000142273."
+    },
+    {
+      "type": "link",
+      "label": "WIPO Global Brand Database — application record",
+      "url": "https://branddb.wipo.int/en/similarname/brand/GE502026000142273"
+    },
+    {
+      "type": "paragraph",
+      "text": "Status date: December 14, 2026."
+    },
+    {
+      "type": "paragraph",
+      "text": "Important: The registration process is ongoing. A pending application is not a completed trademark registration; registration requires a positive decision and entry in the relevant register."
+    }
+  ]
 }
