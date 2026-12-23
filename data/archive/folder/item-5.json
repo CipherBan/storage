@@ -12,5 +12,20 @@
     "document"
   ],
   "searchText": "Domain-related document from the project's early records.",
-  "featured": true
+  "featured": true,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Document"
+    },
+    {
+      "type": "paragraph",
+      "text": "This PDF document is preserved as part of the project's early domain-related records."
+    },
+    {
+      "type": "download",
+      "path": "data/archive/folder/media/10-20-2024-aprox-domain_placeholder_PDF.pdf",
+      "label": "Download PDF document"
+    }
+  ]
 }
