@@ -14,5 +14,22 @@
   ],
   "searchText": "Early design sketches; retro-inspired machine; coding-style direction; CorelDRAW.",
   "featured": true,
-  "thumbnail": "data/archive/folder/media/6-11-2024-retro-style-sketch.jpg"
+  "thumbnail": "data/archive/folder/media/6-11-2024-retro-style-sketch.jpg",
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Early design sketch"
+    },
+    {
+      "type": "image",
+      "path": "data/archive/folder/media/6-11-2024-retro-style-sketch.jpg",
+      "alt": "Early retro-inspired design sketch",
+      "caption": "Early design sketch"
+    },
+    {
+      "type": "download",
+      "path": "data/archive/folder/media/6-11-2024-retro-style-sketch.jpg",
+      "label": "Download image"
+    }
+  ]
 }
