@@ -1,6 +1,6 @@
 {
   "title": "About",
-  "description": "Project background, history, objectives, ownership, technical development and documentation.",
+  "description": "CipherBan’s project concept, founder, development history and information website.",
   "tags": [
     "project",
     "history",
@@ -20,20 +20,20 @@
     "privacy",
     "platform"
   ],
-  "searchText": "Project background, origins, development history, founder, technical architecture, original website versions, source code, branding, privacy approach and objectives.",
+  "searchText": "CipherBan background, cryptographic access management, founder and development history, news and archive records.",
   "featured": false,
   "about": {
     "archive": {
       "name": "About CipherBan",
       "subtitle": "A cryptographic platform for content publishing and communication.",
-      "description": "This website is CipherBan's public information and documentation hub. It brings together project background, official updates, development history and selected records of the project's design and technical work.",
+      "description": "CipherBan is an independent digital project developing a platform for users to publish content and communicate. Its approach uses cryptographic keys to manage access to shared content and user connections. The platform is still under development.",
       "image": "data/archive/media/cbarch.png",
       "established": "2024",
-      "type": "Project information and archive",
-      "status": "Active"
+      "type": "Independent digital project",
+      "status": "In development"
     },
     "owner": {
-      "heading": "Project Founder",
+      "heading": "Founder",
       "name": "Konstantine Kadaria",
       "role": "Founder and Administrator",
       "photo": "data/site/media/social-image.png",
@@ -55,33 +55,38 @@
       ]
     },
     "history": {
-      "heading": "Development History",
-      "text": "The archive preserves selected records from CipherBan's development, including early visual concepts, logo work, website implementations and technical materials. These records provide context for how the project has evolved.",
+      "heading": "Development history",
+      "text": "Explore selected records documenting CipherBan’s design, website development and technical work.",
       "milestones": [
         {
           "year": "2024",
           "title": "Early Design Sketches",
-          "description": "Visual experiments exploring the project's early creative direction."
+          "description": "Visual experiments exploring the project's early creative direction.",
+          "record": "item-2"
         },
         {
           "year": "2024",
           "title": "Logo Development",
-          "description": "Logo artwork documenting the development of CipherBan's visual identity."
+          "description": "Logo artwork documenting the development of CipherBan's visual identity.",
+          "record": "item-3"
         },
         {
           "year": "2024",
           "title": "WordPress Development",
-          "description": "A preserved PHP template documents part of the project's WordPress development."
+          "description": "A preserved PHP template documents part of the project's WordPress development.",
+          "record": "item-4"
         },
         {
           "year": "2024",
           "title": "Domain-related Document",
-          "description": "A domain-related document forms part of the project's early records."
+          "description": "A domain-related document forms part of the project's early records.",
+          "record": "item-5"
         },
         {
           "year": "2024",
           "title": "Nginx-era Website",
-          "description": "A preserved HTML page documents an early implementation of the project website."
+          "description": "A preserved HTML page documents an early implementation of the project website.",
+          "record": "item-6"
         }
       ]
     },
@@ -106,8 +111,8 @@
       "approach": "Records are presented with context and links to the preserved original materials where available."
     },
     "mission": {
-      "heading": "Purpose of This Website",
-      "text": "This website serves as a central place to learn about CipherBan, follow official project news and explore selected records of its development. The archive is one part of the site, alongside project information and updates."
+      "heading": "About this website",
+      "text": "CipherBan Info is the project's public information and documentation hub. It publishes official news and preserves selected design and technical records, with context and access to original materials where available."
     },
     "sections": [
       {
@@ -133,13 +138,18 @@
       },
       {
         "label": "CipherBan on LinkedIn",
-        "url": "https://www.linkedin.com/company/cipherban?trk=public_profile_topcard-current-company",
+        "url": "https://www.linkedin.com/company/cipherban",
         "description": "CipherBan project page and updates."
       },
       {
-        "label": "CipherBan Website",
+        "label": "Development website",
         "url": "https://cipherban.pages.dev/",
-        "description": "Live static website showcasing the project's public-facing pages."
+        "description": "Public development environment for the CipherBan platform."
+      },
+      {
+        "label": "Official website",
+        "url": "https://cipherban.com/",
+        "description": "CipherBan's official website."
       }
     ]
   }
