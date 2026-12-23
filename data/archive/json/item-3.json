@@ -1,7 +1,7 @@
 {
   "title": "Logo Development",
   "year": 2024,
-  "description": "Logo artwork showing an early version of CipherBan's visual identity and the design used to represent the project.",
+  "description": "Development of CipherBan’s visual identity from the November 2024 wordmark to the March 2025 mobile navigation logo, footer artwork and custom lock-symbol favicon.",
   "tags": [
     "history",
     "logo",
@@ -10,26 +10,72 @@
   "keywords": [
     "logo artwork",
     "visual identity",
-    "branding"
+    "branding",
+    "wordmark",
+    "mobile navigation",
+    "footer logo",
+    "favicon",
+    "lock symbol",
+    "2025"
   ],
-  "searchText": "CipherBan logo artwork and visual identity development.",
+  "searchText": "CipherBan visual identity development: 11 November 2024 logo artwork and 3 March 2025 mobile navigation logo, footer logo and custom lock-symbol favicon.",
   "featured": false,
   "thumbnail": "data/archive/media/11_11_2024_logo.png",
   "blocks": [
     {
       "type": "heading",
-      "text": "CipherBan logo artwork"
+      "text": "Early wordmark — 11 November 2024"
+    },
+    {
+      "type": "paragraph",
+      "text": "An early version of the CipherBan wordmark, preserved as part of the project’s visual identity development."
     },
     {
       "type": "image",
       "path": "data/archive/media/11_11_2024_logo.png",
-      "alt": "CipherBan logo artwork",
-      "caption": "CipherBan logo artwork"
+      "alt": "Early CipherBan wordmark",
+      "caption": "Original logo artwork — 11 November 2024",
+      "presentation": "logo"
     },
     {
       "type": "download",
       "path": "data/archive/media/11_11_2024_logo.png",
-      "label": "Download image"
+      "label": "Download original artwork"
+    },
+    {
+      "type": "heading",
+      "text": "Website identity — 3 March 2025"
+    },
+    {
+      "type": "paragraph",
+      "text": "The later designs explore how the CipherBan identity could be applied to different parts of the website. The mobile navigation concept combines the wordmark with a custom lock symbol, while the footer and favicon use the symbol in more compact forms."
+    },
+    {
+      "type": "gallery",
+      "images": [
+        {
+          "path": "data/archive/media/03_03_2025_mobile_nav_logo.png",
+          "alt": "CipherBan wordmark with lock symbol",
+          "caption": "Mobile navigation logo — design concept",
+          "wide": true
+        },
+        {
+          "path": "data/archive/media/03_03_2025_footer_logo.png",
+          "alt": "Lock symbol between horizontal rules",
+          "caption": "Footer logo — website example"
+        },
+        {
+          "path": "data/archive/media/03_03_2025_favicon.png",
+          "alt": "Custom lock-shaped favicon",
+          "caption": "Favicon — custom lock symbol"
+        }
+      ],
+      "presentation": "logo"
+    },
+    {
+      "type": "paragraph",
+      "text": "These assets document the project's earlier branding and interface design choices. They are preserved here as historical artwork rather than a specification of the current brand."
     }
-  ]
+  ],
+  "period": "2024–2025"
 }
