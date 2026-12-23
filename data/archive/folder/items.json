@@ -7,7 +7,6 @@
       "year": 2024,
       "title": "Early Design Sketches",
       "description": "An early visual concept created in CorelDRAW, exploring a retro-inspired machine alongside coding-related elements. The sketch reflects one of the visual directions considered for CipherBan during its early development.",
-      "html": "archive/folder/item-2.html",
       "assets": [
         {
           "role": "preview",
@@ -15,14 +14,14 @@
           "path": "data/archive/folder/media/6-11-2024-retro-style-sketch.jpg",
           "format": ".jpg"
         }
-      ]
+      ],
+      "record": "folder/item-2"
     },
     {
       "id": "history-logo-svg",
       "year": 2024,
       "title": "Logo Development",
       "description": "Logo artwork showing an early version of CipherBan's visual identity and the design used to represent the project.",
-      "html": "archive/folder/item-3.html",
       "assets": [
         {
           "role": "preview",
@@ -30,14 +29,14 @@
           "path": "data/archive/folder/media/11_11_2024_logo.png",
           "format": ".png"
         }
-      ]
+      ],
+      "record": "folder/item-3"
     },
     {
       "id": "history-first-wordpress",
       "year": 2024,
       "title": "WordPress Development",
       "description": "A preserved PHP template for a custom WordPress Author Page, documenting an early stage of CipherBan's website development and its custom page design.",
-      "html": "archive/folder/item-4.html",
       "assets": [
         {
           "role": "source-sample",
@@ -45,14 +44,14 @@
           "path": "data/archive/folder/media/7_10_2024_author-php.php",
           "format": ".php"
         }
-      ]
+      ],
+      "record": "folder/item-4"
     },
     {
       "id": "history-domain-registration",
       "year": 2024,
       "title": "Domain-related Document",
       "description": "A PDF document associated with the project's early domain setup and planning, preserved among its development records.",
-      "html": "archive/folder/item-5.html",
       "assets": [
         {
           "role": "document",
@@ -65,14 +64,14 @@
         "history",
         "domain",
         "document"
-      ]
+      ],
+      "record": "folder/item-5"
     },
     {
       "id": "history-first-nginx",
       "year": 2024,
       "title": "Nginx-era Website",
       "description": "An HTML page from an early website implementation. Its interface includes File, Template, Message, Contact and Stream sections, providing a snapshot of the website's structure and planned features.",
-      "html": "archive/folder/item-6.html",
       "assets": [
         {
           "role": "source",
@@ -80,28 +79,28 @@
           "path": "data/archive/folder/media/12-15-2024-nginx-index.html",
           "format": ".html"
         }
-      ]
+      ],
+      "record": "folder/item-6"
     },
     {
       "id": "history-cipherban-public-showcase",
       "year": 2026,
       "title": "CipherBan Website — Public Showcase",
       "description": "Two Internet Archive captures of the public CipherBan website. The 18 December 2026 /info capture is the verified working replay; the earlier 17 December 2026 capture remains preserved. The newer Save Page Now report records 42 downloaded elements.",
-      "html": "archive/folder/item-7.html",
       "tags": [
         "history",
         "CipherBan",
         "website",
         "public showcase",
         "Internet Archive"
-      ]
+      ],
+      "record": "folder/item-7"
     },
     {
       "id": "github-cloudflare-key-tools",
       "year": 2026,
       "title": "GitHub Integration — Cloudflare Website",
       "description": "Integration workspace for connecting the original Key Tools GitHub repository to Cloudflare Pages and embedding its deployment in the archive.",
-      "html": "archive/folder/item-8.html",
       "tags": [
         "Key Tools",
         "GitHub",
@@ -109,7 +108,8 @@
         "integration",
         "deployment",
         "iframe"
-      ]
+      ],
+      "record": "folder/item-8"
     }
   ]
 }
