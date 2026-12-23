@@ -19,5 +19,57 @@
     "working archive replay"
   ],
   "searchText": "CipherBan public website and info page captured by the Internet Archive Wayback Machine on 18 December 2026. The newer replay is verified to load correctly; the earlier 17 December 2026 capture is preserved for comparison.",
-  "featured": true
+  "featured": true,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Latest verified Internet Archive capture"
+    },
+    {
+      "type": "paragraph",
+      "text": "Captured on 18 December 2026 at 13:04:59 UTC. Archived page: /info. Save Page Now reported 42 downloaded elements; the replay was verified to load correctly."
+    },
+    {
+      "type": "link",
+      "url": "https://web.archive.org/web/20261218130459/https://cipherban.pages.dev/info",
+      "label": "Open the 18 December 2026 capture"
+    },
+    {
+      "type": "heading",
+      "text": "Save Page Now confirmation"
+    },
+    {
+      "type": "image",
+      "path": "data/archive/folder/media/wayback-archive-2026-12-18-170724.png",
+      "alt": "Internet Archive Save Page Now confirmation showing 42 downloaded elements",
+      "caption": "Save Page Now confirmation — 18 December 2026"
+    },
+    {
+      "type": "download",
+      "path": "data/archive/folder/media/wayback-archive-2026-12-18-170724.png",
+      "label": "Download confirmation screenshot"
+    },
+    {
+      "type": "heading",
+      "text": "Earlier capture retained"
+    },
+    {
+      "type": "paragraph",
+      "text": "The earlier 17 December 2026 capture (17:46:06 UTC; 95 downloaded elements) remains preserved as historical evidence."
+    },
+    {
+      "type": "link",
+      "url": "https://web.archive.org/web/20261217174606/https://cipherban.pages.dev/",
+      "label": "Open the 17 December 2026 capture"
+    },
+    {
+      "type": "heading",
+      "text": "Original website"
+    },
+    {
+      "type": "link",
+      "url": "https://cipherban.pages.dev/",
+      "label": "CipherBan development website"
+    }
+  ]
 }
