@@ -20,7 +20,7 @@
       "heading": "CipherBan Project Archive",
       "subtitle": "A cryptographic platform for content publishing and communication.",
       "description": "This website brings together information about CipherBan, official news, project developments and selected records of its design and technical history.",
-      "image": "data/archive/folder/media/cbarch.png",
+      "image": "data/archive/media/cbarch.png",
       "primaryButton": {
         "label": "Explore the Archive",
         "action": "archive"
