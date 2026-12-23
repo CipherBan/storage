@@ -13,5 +13,22 @@
   ],
   "searchText": "CipherBan logo artwork and visual identity development.",
   "featured": false,
-  "thumbnail": "data/archive/folder/media/11_11_2024_logo.png"
+  "thumbnail": "data/archive/folder/media/11_11_2024_logo.png",
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "CipherBan logo artwork"
+    },
+    {
+      "type": "image",
+      "path": "data/archive/folder/media/11_11_2024_logo.png",
+      "alt": "CipherBan logo artwork",
+      "caption": "CipherBan logo artwork"
+    },
+    {
+      "type": "download",
+      "path": "data/archive/folder/media/11_11_2024_logo.png",
+      "label": "Download image"
+    }
+  ]
 }
