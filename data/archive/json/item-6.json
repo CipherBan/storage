@@ -25,12 +25,12 @@
     },
     {
       "type": "source",
-      "path": "data/archive/folder/media/12-15-2024-nginx-index.html",
+      "path": "data/archive/media/12-15-2024-nginx-index.html",
       "label": "Nginx-era website HTML source"
     },
     {
       "type": "download",
-      "path": "data/archive/folder/media/12-15-2024-nginx-index.html",
+      "path": "data/archive/media/12-15-2024-nginx-index.html",
       "label": "Download HTML file"
     },
     {
