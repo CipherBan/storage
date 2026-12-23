@@ -44,7 +44,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Application source: konstantinekadaria/key-tools. Delivery: GitHub Pages. The original index loads its own HTML, CSS, JavaScript and crypto libraries. Cloudflare integration is planned after the development stage."
+      "text": "Application source: CipherBan/key-tools. Delivery: GitHub Pages. The original index loads its own HTML, CSS, JavaScript and crypto libraries. Cloudflare integration is planned after the development stage."
     }
   ]
 }
