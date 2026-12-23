@@ -11,7 +11,7 @@
         {
           "role": "preview",
           "label": "Early design sketch",
-          "path": "data/archive/folder/media/6-11-2024-retro-style-sketch.jpg",
+          "path": "data/archive/media/6-11-2024-retro-style-sketch.jpg",
           "format": ".jpg"
         }
       ],
@@ -26,7 +26,7 @@
         {
           "role": "preview",
           "label": "CipherBan logo artwork",
-          "path": "data/archive/folder/media/11_11_2024_logo.png",
+          "path": "data/archive/media/11_11_2024_logo.png",
           "format": ".png"
         }
       ],
@@ -41,7 +41,7 @@
         {
           "role": "source-sample",
           "label": "WordPress Author Page template",
-          "path": "data/archive/folder/media/7_10_2024_author-php.php",
+          "path": "data/archive/media/7_10_2024_author-php.php",
           "format": ".php"
         }
       ],
@@ -56,7 +56,7 @@
         {
           "role": "document",
           "label": "Domain-related PDF document",
-          "path": "data/archive/folder/media/10-20-2024-aprox-domain_placeholder_PDF.pdf",
+          "path": "data/archive/media/10-20-2024-aprox-domain_placeholder_PDF.pdf",
           "format": ".pdf"
         }
       ],
@@ -76,7 +76,7 @@
         {
           "role": "source",
           "label": "Nginx-era website HTML page",
-          "path": "data/archive/folder/media/12-15-2024-nginx-index.html",
+          "path": "data/archive/media/12-15-2024-nginx-index.html",
           "format": ".html"
         }
       ],
