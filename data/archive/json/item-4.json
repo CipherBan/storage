@@ -25,12 +25,12 @@
     },
     {
       "type": "source",
-      "path": "data/archive/folder/media/7_10_2024_author-php.php",
+      "path": "data/archive/media/7_10_2024_author-php.php",
       "label": "WordPress Author Page PHP source"
     },
     {
       "type": "download",
-      "path": "data/archive/folder/media/7_10_2024_author-php.php",
+      "path": "data/archive/media/7_10_2024_author-php.php",
       "label": "Download PHP source"
     }
   ]
