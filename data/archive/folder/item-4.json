@@ -13,5 +13,25 @@
     "WordPress development"
   ],
   "searchText": "WordPress Author Page PHP template and early website development.",
-  "featured": true
+  "featured": true,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "PHP source code"
+    },
+    {
+      "type": "paragraph",
+      "text": "This preserved PHP template is displayed as read-only text; it is never executed."
+    },
+    {
+      "type": "source",
+      "path": "data/archive/folder/media/7_10_2024_author-php.php",
+      "label": "WordPress Author Page PHP source"
+    },
+    {
+      "type": "download",
+      "path": "data/archive/folder/media/7_10_2024_author-php.php",
+      "label": "Download PHP source"
+    }
+  ]
 }
