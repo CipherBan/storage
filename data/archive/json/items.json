@@ -15,7 +15,7 @@
           "format": ".jpg"
         }
       ],
-      "record": "folder/item-2"
+      "record": "item-2"
     },
     {
       "id": "history-logo-svg",
@@ -30,7 +30,7 @@
           "format": ".png"
         }
       ],
-      "record": "folder/item-3"
+      "record": "item-3"
     },
     {
       "id": "history-first-wordpress",
@@ -45,7 +45,7 @@
           "format": ".php"
         }
       ],
-      "record": "folder/item-4"
+      "record": "item-4"
     },
     {
       "id": "history-domain-registration",
@@ -65,7 +65,7 @@
         "domain",
         "document"
       ],
-      "record": "folder/item-5"
+      "record": "item-5"
     },
     {
       "id": "history-first-nginx",
@@ -80,7 +80,7 @@
           "format": ".html"
         }
       ],
-      "record": "folder/item-6"
+      "record": "item-6"
     },
     {
       "id": "history-cipherban-public-showcase",
@@ -94,7 +94,7 @@
         "public showcase",
         "Internet Archive"
       ],
-      "record": "folder/item-7"
+      "record": "item-7"
     },
     {
       "id": "github-cloudflare-key-tools",
@@ -109,7 +109,7 @@
         "deployment",
         "iframe"
       ],
-      "record": "folder/item-8"
+      "record": "item-8"
     }
   ]
 }
