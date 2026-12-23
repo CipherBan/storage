@@ -1,45 +1,47 @@
 {
-  "title": "CipherBan Project Archive",
-  "description": "Official project information, news and selected records documenting CipherBan's design and development.",
+  "title": "CipherBan Info",
+  "description": "Official project information, news and selected design and development records.",
   "tags": [
-    "home",
-    "archive",
-    "welcome"
-  ],
-  "keywords": [
-    "welcome",
-    "featured",
-    "recent",
+    "CipherBan",
+    "project information",
+    "news",
     "archive"
   ],
-  "searchText": "CipherBan Project Archive — official project information, news, background and selected design and development records.",
+  "keywords": [
+    "project updates",
+    "development",
+    "archive",
+    "design",
+    "technical records"
+  ],
+  "searchText": "CipherBan Info — official project information, news and selected design and development records.",
   "featured": false,
   "home": {
     "welcome": {
       "enabled": true,
-      "heading": "CipherBan Project Archive",
+      "heading": "CipherBan Info",
       "subtitle": "A cryptographic platform for content publishing and communication.",
-      "description": "This website brings together information about CipherBan, official news, project developments and selected records of its design and technical history.",
+      "description": "Official project information, news and the design and technical history of CipherBan.",
       "image": "data/archive/media/cbarch.png",
       "primaryButton": {
-        "label": "Explore the Archive",
-        "action": "archive"
+        "label": "Browse the archive",
+        "action": "explore"
       },
       "secondaryButton": {
-        "label": "Search Collection",
+        "label": "Search records",
         "action": "search"
       }
     },
     "featured": {
       "enabled": true,
-      "heading": "Featured Collection",
-      "description": "A hand-picked selection of preserved designs, source samples and project records.",
+      "heading": "Featured archive records",
+      "description": "Selected designs, source samples and development records.",
       "limit": 6
     },
     "recent": {
       "enabled": true,
-      "heading": "More from the Archive",
-      "description": "Other records and materials from the collection.",
+      "heading": "More from the archive",
+      "description": "Other preserved project records.",
       "limit": 3
     },
     "about": {
