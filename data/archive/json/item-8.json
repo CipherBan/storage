@@ -1,6 +1,6 @@
 {
   "title": "GitHub Integration — Cloudflare Website",
-  "description": "Key Tools is embedded directly from its original GitHub Pages deployment. No application source or cryptographic libraries are copied to storage. Cloudflare integration is planned after development.",
+  "description": "Key Tools is served from the CipherBan GitHub Pages project site and embedded in the archive. Its source and cryptographic libraries remain in the separate key-tools repository.",
   "tags": [
     "Key Tools",
     "GitHub",
@@ -17,7 +17,7 @@
     "load HTML JavaScript CSS from GitHub",
     "Cloudflare future deployment"
   ],
-  "searchText": "Key Tools iframe GitHub Pages https://konstantinekadaria.github.io/key-tools/ GitHub integration development workspace.",
+  "searchText": "Key Tools CipherBan GitHub Pages https://cipherban.github.io/key-tools/ source repository https://github.com/CipherBan/key-tools iframe integration.",
   "featured": true,
   "blocks": [
     {
@@ -30,12 +30,12 @@
     },
     {
       "type": "embed",
-      "url": "https://konstantinekadaria.github.io/key-tools/",
+      "url": "https://cipherban.github.io/key-tools/",
       "title": "Key Tools — hosted by GitHub Pages"
     },
     {
       "type": "link",
-      "url": "https://github.com/konstantinekadaria/key-tools",
+      "url": "https://github.com/CipherBan/key-tools",
       "label": "View Key Tools source repository"
     },
     {
