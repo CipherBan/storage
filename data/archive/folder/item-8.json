@@ -1,6 +1,6 @@
 {
   "title": "GitHub Integration — Cloudflare Website",
-  "description": "Item 8 embeds the live Key Tools application directly from its original GitHub repository using jsDelivr CDN. Its HTML, JavaScript, CSS and cryptographic libraries are loaded by the dedicated iframe; no source is copied into my-storage. Cloudflare integration is planned after development.",
+  "description": "Key Tools is embedded directly from its original GitHub Pages deployment. No application source or cryptographic libraries are copied to storage. Cloudflare integration is planned after development.",
   "tags": [
     "Key Tools",
     "GitHub",
@@ -17,6 +17,34 @@
     "load HTML JavaScript CSS from GitHub",
     "Cloudflare future deployment"
   ],
-  "searchText": "Item 8. Embed the original konstantinekadaria/key-tools application in archive/folder/item-8.html using a dedicated iframe whose src is https://cdn.jsdelivr.net/gh/konstantinekadaria/key-tools@main/index.html. The original index loads its own assets/styles.css, js/elliptic.js, js/crypto-js.js, js/input-loader.js and js/key-tools.js. No source code is copied. Cloudflare is a later deployment step after Key Tools development.",
-  "featured": true
+  "searchText": "Key Tools iframe GitHub Pages https://konstantinekadaria.github.io/key-tools/ GitHub integration development workspace.",
+  "featured": true,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Key Tools"
+    },
+    {
+      "type": "paragraph",
+      "text": "Key Tools runs from its original GitHub Pages deployment inside a sandboxed iframe. No cryptographic source files are copied into the archive."
+    },
+    {
+      "type": "embed",
+      "url": "https://konstantinekadaria.github.io/key-tools/",
+      "title": "Key Tools — hosted by GitHub Pages"
+    },
+    {
+      "type": "link",
+      "url": "https://github.com/konstantinekadaria/key-tools",
+      "label": "View Key Tools source repository"
+    },
+    {
+      "type": "heading",
+      "text": "Integration architecture"
+    },
+    {
+      "type": "paragraph",
+      "text": "Application source: konstantinekadaria/key-tools. Delivery: GitHub Pages. The original index loads its own HTML, CSS, JavaScript and crypto libraries. Cloudflare integration is planned after the development stage."
+    }
+  ]
 }
