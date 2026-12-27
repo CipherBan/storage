@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "slug": "social-media-accounts",
+      "type": "news",
+      "category": "Community",
+      "date": "2026-12-27",
+      "title": "CipherBan Social Media Accounts",
+      "summary": "CipherBan has established official accounts across several social media platforms for future communication and community engagement.",
+      "body": [
+        "These accounts may remain inactive or receive limited updates during the platform's development.",
+        "Official social media accounts:",
+        "Reddit: https://reddit.com/r/CipherBan/",
+        "X: https://x.com/CipherBan",
+        "TikTok: https://tiktok.com/@cipherban",
+        "LinkedIn: https://linkedin.com/company/cipherban",
+        "Facebook: https://facebook.com/cipherban.official",
+        "Instagram: https://instagram.com/cipherban.official",
+        "YouTube: https://www.youtube.com/@CipherBan",
+        "Additional official channels may be introduced as the project develops.",
+        "The CipherBan information website remains the primary source for official news, announcements and development updates."
+      ]
+    },
+    {
       "slug": "invitation-to-content-creators",
       "type": "announcement",
       "category": "Opportunity",
